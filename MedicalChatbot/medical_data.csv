@@ -1,0 +1,1001 @@
+Patient_ID,Name,Age,Gender,BMI,Blood_Pressure_systolic,Blood_Pressure_Diastolic,Glucose,Smoking_History,Temperature,Primary_Diagnosis,Admission Year,Recovery Status,CardioVascular Risk Score,Cardiovascular Risk Level,Diabetes Risk Score,Diabetes Risk Level,Obesity Risk Score,Obesity Risk Level
+P1521,Gregory King,48,Male,23.8,110,75,176,Never,98,Diabetes,2024,Recovered,0.2,Low,0.7,High,0.3,Moderate
+P1737,Katherine Hernandez,84,Female,35.9,100,72,88.5,Former,98.6,Obesity,2021,Recovered,0.5,Moderate,0.5,Moderate,0.9,High
+P1740,Manuel Garrison,36,Male,33.4,110,65,99.7,Current,98.6,Obesity,2022,Recovered,0.4,Moderate,0.4,Moderate,0.6,Moderate
+P1660,Mrs. Tabitha Briggs,76,Male,18,110,78,152,Former,98.9,Diabetes,2024,Recovered,0.6,Moderate,0.8,High,0.4,Moderate
+P1411,Lisa Griffin,56,Female,20.2,112,75,127,Former,97.6,Diabetes,2020,Recovered,0.5,Moderate,0.7,High,0.5,Moderate
+P1678,Tony Davis,31,Female,29.5,108,67,146,Never,99,Diabetes,2022,Under Treatment,0.1,Low,0.4,Moderate,0.2,Low
+P1626,Adam Fisher,39,Female,26,101,63,152,Never,96.7,Diabetes,2022,Under Treatment,0.1,Low,0.4,Moderate,0.2,Low
+P1513,Robert Thomas,22,Female,26.5,113,63,167,Never,98.2,Diabetes,2024,Under Treatment,0.1,Low,0.4,Moderate,0.2,Low
+P1859,Kayla Rogers,82,Female,39.8,108,72,137.1,Former,98.3,Obesity,2019,Recovered,0.6,Moderate,0.7,High,1,High
+P1136,Todd Griffin,84,Female,22.6,132,90,98.2,Former,99,Cardiovascular Disease,2020,Recovered,0.7,High,0.3,Moderate,0.4,Moderate
+P1811,Kelsey Collins,78,Female,35.4,117,77,107.7,Never,98.6,Obesity,2024,Recovered,0.3,Moderate,0.4,Moderate,0.8,High
+P1076,Robert Bryan,26,Female,21,134,87,143.1,Current,97.6,Cardiovascular Disease,2020,Critical,0.6,Moderate,0.3,Moderate,0.3,Moderate
+P1636,Alexander White,77,Female,22.8,102,68,175,Current,97.9,Diabetes,2020,Recovered,0.5,Moderate,0.7,High,0.5,Moderate
+P1973,Deborah Lopez,53,Male,39.6,104,77,75.1,Current,98.7,Obesity,2022,Under Treatment,0.6,Moderate,0.6,Moderate,0.8,High
+P1938,Jeffrey Proctor,48,Male,36.9,114,63,95.4,Current,98.5,Obesity,2021,Recovered,0.4,Moderate,0.6,Moderate,0.8,High
+P1899,Susan Nichols,68,Female,31.9,104,76,136,Never,98.2,Obesity,2020,Recovered,0.4,Moderate,0.6,Moderate,0.9,High
+P1280,Ryan Morrison,57,Female,26,149,81,72,Never,98.3,Cardiovascular Disease,2023,Recovered,0.5,Moderate,0.2,Low,0.3,Moderate
+P1883,Ashley Jones,72,Male,34.9,100,70,39.2,Never,99.1,Obesity,2022,Recovered,0.4,Moderate,0.5,Moderate,0.7,High
+P1761,Robert Bennett,53,Female,38.5,113,65,98.7,Current,98.2,Obesity,2019,Critical,0.5,Moderate,0.5,Moderate,0.9,High
+P1319,Margaret Herrera,66,Male,20.8,138,84,123.8,Never,98.5,Cardiovascular Disease,2021,Critical,0.6,Moderate,0.3,Moderate,0.2,Low
+P1549,Alex Roberts,74,Male,20.4,113,66,154,Never,100.1,Diabetes,2023,Recovered,0.4,Moderate,0.7,High,0.3,Moderate
+P1174,Darius Dawson,24,Male,22.4,142,90,98.4,Never,97.6,Cardiovascular Disease,2023,Recovered,0.4,Moderate,0.1,Low,0,Low
+P1371,Jonathan Craig,20,Male,19.4,103,69,154,Never,97.3,Diabetes,2019,Critical,0.2,Low,0.5,Moderate,0.1,Low
+P1527,Emily Mcintosh,52,Female,21.3,104,68,161,Former,99.1,Diabetes,2021,Under Treatment,0.5,Moderate,0.7,High,0.5,Moderate
+P1210,Lance Wolfe,50,Female,27,134,84,63.3,Never,98.1,Cardiovascular Disease,2022,Recovered,0.5,Moderate,0.2,Low,0.3,Moderate
+P1235,Nicholas Thompson,59,Male,23.7,133,85,100.3,Never,98.4,Cardiovascular Disease,2018,Recovered,0.6,Moderate,0.3,Moderate,0.2,Low
+P1101,Christine Smith,63,Male,19.9,134,98,114.8,Former,98.1,Cardiovascular Disease,2021,Recovered,0.8,High,0.4,Moderate,0.3,Moderate
+P1986,Edward Williams,44,Male,36,101,62,121.2,Current,98.4,Obesity,2019,Recovered,0.4,Moderate,0.4,Moderate,0.8,High
+P1902,Elizabeth Blanchard,27,Male,39.4,114,64,97.3,Former,99.7,Obesity,2023,Recovered,0.4,Moderate,0.4,Moderate,0.6,Moderate
+P1947,Tina Miller,75,Female,36.4,104,65,110.9,Never,99.2,Obesity,2022,Recovered,0.3,Moderate,0.4,Moderate,0.8,High
+P1346,Sophia Wilson,32,Female,19.4,127,88,47.8,Current,99.2,Cardiovascular Disease,2021,Recovered,0.3,Moderate,0.1,Low,0.2,Low
+P1139,Heather Stuart,37,Female,20.2,148,90,93.5,Never,97.6,Cardiovascular Disease,2018,Recovered,0.3,Moderate,0,Low,0.1,Low
+P1621,Jason Torres,58,Male,28.6,106,68,171,Former,97.8,Diabetes,2018,Recovered,0.6,Moderate,0.8,High,0.4,Moderate
+P1499,Shannon Howell,41,Male,20.3,108,66,141,Current,96.6,Diabetes,2020,Under Treatment,0.4,Moderate,0.6,Moderate,0.4,Moderate
+P1370,Trevor Washington,34,Female,27.8,108,76,136,Never,98,Diabetes,2020,Under Treatment,0.1,Low,0.4,Moderate,0.2,Low
+P1198,Robert Wagner,20,Female,27.5,129,87,121.2,Current,99.3,Cardiovascular Disease,2024,Recovered,0.3,Moderate,0.1,Low,0.2,Low
+P1687,Brandon Parrish,83,Male,23,116,72,129,Never,99,Diabetes,2019,Critical,0.4,Moderate,0.7,High,0.3,Moderate
+P1584,Lawrence Weaver,54,Female,27.2,101,69,167,Never,98.4,Diabetes,2021,Critical,0.3,Moderate,0.6,Moderate,0.4,Moderate
+P1901,Kristen Jones,54,Male,38.8,100,67,85.9,Former,98.6,Obesity,2021,Recovered,0.6,Moderate,0.6,Moderate,0.8,High
+P1059,Debra Knapp,50,Female,28.4,129,93,104.8,Current,98.1,Cardiovascular Disease,2024,Recovered,0.5,Moderate,0.3,Moderate,0.4,Moderate
+P1328,Diane Alvarado,41,Male,25.7,144,87,125.3,Former,98.7,Cardiovascular Disease,2023,Under Treatment,0.6,Moderate,0.2,Low,0.3,Moderate
+P1096,Evan Burns,69,Male,20.1,147,93,113.9,Former,99.1,Cardiovascular Disease,2023,Under Treatment,0.8,High,0.4,Moderate,0.3,Moderate
+P1312,Lisa Wise,79,Male,20.3,123,94,95.3,Former,97.5,Cardiovascular Disease,2024,Critical,0.6,Moderate,0.4,Moderate,0.3,Moderate
+P1974,Tonya Trujillo,28,Male,34.9,110,79,115.6,Never,98.8,Obesity,2023,Under Treatment,0.2,Low,0.3,Moderate,0.5,Moderate
+P1299,Caleb Allen,69,Female,26.8,155,92,127.9,Former,99.3,Cardiovascular Disease,2020,Under Treatment,0.8,High,0.5,Moderate,0.5,Moderate
+P1277,Shelly Tran,26,Male,26.2,137,99,58.8,Never,98.3,Cardiovascular Disease,2021,Recovered,0.4,Moderate,0.1,Low,0,Low
+P1924,Yvette Avila,68,Male,37.8,102,75,139,Never,99.1,Obesity,2024,Recovered,0.5,Moderate,0.7,High,0.8,High
+P1601,Ms. Cindy Hamilton MD,32,Female,20.3,113,70,142,Never,100.6,Diabetes,2021,Recovered,0.1,Low,0.4,Moderate,0.2,Low
+P1439,Samuel Trevino,20,Female,24.2,116,72,146,Former,98.5,Diabetes,2018,Recovered,0.3,Moderate,0.5,Moderate,0.3,Moderate
+P1837,Meredith Bridges,33,Male,33.3,104,62,139.9,Never,98.9,Obesity,2020,Under Treatment,0.3,Moderate,0.5,Moderate,0.6,Moderate
+P1570,Alec Reyes,31,Male,25.3,106,60,179,Former,98.1,Diabetes,2022,Recovered,0.4,Moderate,0.6,Moderate,0.2,Low
+P1879,Denise Jones,69,Male,40,108,64,92.3,Never,98.7,Obesity,2020,Under Treatment,0.4,Moderate,0.5,Moderate,0.7,High
+P1261,Mark Sloan,20,Male,19.8,160,99,102.8,Never,98.9,Cardiovascular Disease,2024,Recovered,0.4,Moderate,0.1,Low,0,Low
+P1578,Michael Castillo,22,Male,29.1,109,66,135,Current,98.7,Diabetes,2022,Recovered,0.4,Moderate,0.6,Moderate,0.2,Low
+P1023,Mary Harrington,22,Male,21.3,157,95,153.4,Never,97.9,Cardiovascular Disease,2018,Recovered,0.5,Moderate,0.3,Moderate,0.1,Low
+P1030,Nicole Collins,54,Female,20.7,143,88,88.6,Never,98.7,Cardiovascular Disease,2024,Recovered,0.5,Moderate,0.2,Low,0.3,Moderate
+P1617,Ebony Morgan,38,Female,21.8,101,68,141,Never,99.6,Diabetes,2019,Under Treatment,0.1,Low,0.4,Moderate,0.2,Low
+P1010,Ellen Peters,47,Male,22.9,152,83,115.1,Current,98.9,Cardiovascular Disease,2021,Under Treatment,0.6,Moderate,0.4,Moderate,0.3,Moderate
+P1221,Wayne Joseph,57,Female,26.7,121,85,79.9,Former,99.3,Cardiovascular Disease,2018,Critical,0.5,Moderate,0.3,Moderate,0.4,Moderate
+P1820,Henry Flores,39,Female,33.2,102,64,100.1,Current,98.4,Obesity,2021,Recovered,0.3,Moderate,0.3,Moderate,0.7,High
+P1296,Matthew Torres,31,Male,23.6,135,96,117.9,Former,99.1,Cardiovascular Disease,2023,Recovered,0.6,Moderate,0.2,Low,0.1,Low
+P1054,Mary Vance,62,Female,27.8,123,84,101.7,Current,98.8,Cardiovascular Disease,2019,Recovered,0.5,Moderate,0.3,Moderate,0.4,Moderate
+P1542,Daniel Durham,67,Male,22.7,113,60,153,Current,97.9,Diabetes,2019,Recovered,0.6,Moderate,0.8,High,0.4,Moderate
+P1209,April Vasquez,21,Male,24.9,149,92,96.8,Current,98.8,Cardiovascular Disease,2018,Under Treatment,0.6,Moderate,0.2,Low,0.1,Low
+P1604,Anthony Perez,56,Female,27.8,102,71,145,Current,97.9,Diabetes,2019,Under Treatment,0.5,Moderate,0.7,High,0.5,Moderate
+P1692,Amy Gregory,60,Male,22.3,106,65,167,Never,98.2,Diabetes,2022,Under Treatment,0.4,Moderate,0.7,High,0.3,Moderate
+P1662,Dennis Wright,20,Male,24.3,107,70,128,Former,98.7,Diabetes,2019,Recovered,0.4,Moderate,0.6,Moderate,0.2,Low
+P1866,Linda Owens,37,Male,32.7,114,77,110.5,Former,98.8,Obesity,2021,Under Treatment,0.4,Moderate,0.4,Moderate,0.6,Moderate
+P1070,Shannon Gomez,50,Male,22.9,152,88,115.6,Never,97.8,Cardiovascular Disease,2021,Recovered,0.6,Moderate,0.3,Moderate,0.2,Low
+P1543,Richard Hernandez,76,Female,25.5,104,76,163,Never,99.3,Diabetes,2024,Under Treatment,0.3,Moderate,0.6,Moderate,0.4,Moderate
+P1107,Rebecca Lewis,18,Male,25.5,138,99,78.3,Current,99,Cardiovascular Disease,2021,Recovered,0.6,Moderate,0.2,Low,0.1,Low
+P1493,Denise Gomez,18,Male,22.2,116,76,150,Former,98.1,Diabetes,2024,Recovered,0.4,Moderate,0.6,Moderate,0.2,Low
+P1590,Ashley Price,25,Female,24,111,71,142,Former,97.5,Diabetes,2021,Recovered,0.3,Moderate,0.5,Moderate,0.3,Moderate
+P1741,Lisa Johnson,64,Male,33.4,111,77,150.8,Current,98.5,Obesity,2022,Critical,0.7,High,0.8,High,0.9,High
+P1292,Christina Marshall,40,Male,25.4,155,89,91.7,Never,98.3,Cardiovascular Disease,2024,Recovered,0.4,Moderate,0.1,Low,0.2,Low
+P1289,Andrea Valentine,23,Female,18,138,81,155.5,Never,98.7,Cardiovascular Disease,2020,Recovered,0.4,Moderate,0.2,Low,0.2,Low
+P1652,Troy Roberts,37,Male,19.4,103,77,131,Current,98.3,Diabetes,2023,Under Treatment,0.4,Moderate,0.6,Moderate,0.2,Low
+P1039,Kenneth Kennedy,76,Female,21.4,134,82,123.8,Former,97.2,Cardiovascular Disease,2018,Recovered,0.7,High,0.3,Moderate,0.4,Moderate
+P1589,Elizabeth Gross,20,Female,28,109,77,136,Current,98.3,Diabetes,2021,Recovered,0.3,Moderate,0.5,Moderate,0.3,Moderate
+P1307,Andrew Chandler,22,Female,19.5,152,94,103.8,Current,98.4,Cardiovascular Disease,2019,Recovered,0.5,Moderate,0.1,Low,0.2,Low
+P1679,Samuel Bush,27,Male,24.7,113,61,150,Never,99,Diabetes,2021,Recovered,0.2,Low,0.5,Moderate,0.1,Low
+P1066,John Chen,51,Male,22.8,130,87,113.5,Former,98.1,Cardiovascular Disease,2019,Critical,0.8,High,0.4,Moderate,0.3,Moderate
+P1275,Patricia Gould,45,Male,19.9,149,93,60.8,Current,99.8,Cardiovascular Disease,2023,Under Treatment,0.6,Moderate,0.4,Moderate,0.3,Moderate
+P1067,David Graham,62,Female,27.8,141,100,82.1,Former,97.3,Cardiovascular Disease,2023,Recovered,0.7,High,0.3,Moderate,0.4,Moderate
+P1318,Jodi Curtis,69,Male,19.2,129,98,105.4,Former,99.5,Cardiovascular Disease,2023,Critical,0.6,Moderate,0.4,Moderate,0.3,Moderate
+P1548,Brittney Khan,22,Female,20.5,111,70,146,Current,98.4,Diabetes,2019,Recovered,0.3,Moderate,0.5,Moderate,0.3,Moderate
+P1998,Sean Hickman,21,Female,40,112,61,108.6,Former,99.2,Obesity,2021,Recovered,0.3,Moderate,0.3,Moderate,0.7,High
+P1714,Arthur Foster,28,Female,35,115,79,140.5,Never,98.7,Obesity,2023,Recovered,0.2,Low,0.4,Moderate,0.7,High
+P1753,Patricia Walters,20,Female,33.6,114,66,61.2,Never,99.4,Obesity,2022,Recovered,0.1,Low,0.2,Low,0.6,Moderate
+P1327,Ashley Summers,36,Male,24.4,140,95,113.6,Never,98.3,Cardiovascular Disease,2024,Recovered,0.4,Moderate,0.1,Low,0,Low
+P1382,Edward Brown,25,Female,28.3,105,65,165,Never,97.8,Diabetes,2019,Critical,0.1,Low,0.4,Moderate,0.2,Low
+P1451,Connie Woodward,47,Female,25.2,103,73,174,Never,99.6,Diabetes,2019,Under Treatment,0.1,Low,0.6,Moderate,0.4,Moderate
+P1522,David Morgan,80,Male,24.2,105,69,155,Former,98.5,Diabetes,2021,Recovered,0.6,Moderate,0.8,High,0.4,Moderate
+P1218,Emma Gibson,30,Female,21.7,122,93,120.5,Current,98.8,Cardiovascular Disease,2019,Recovered,0.3,Moderate,0.1,Low,0.2,Low
+P1787,Jennifer Singh,57,Male,36,117,74,88.4,Former,99.5,Obesity,2019,Under Treatment,0.6,Moderate,0.6,Moderate,0.8,High
+P1436,James Smith,32,Male,27,103,72,161,Former,97.9,Diabetes,2023,Critical,0.4,Moderate,0.6,Moderate,0.2,Low
+P1764,Michael Atkins,53,Male,35,119,63,136,Current,99,Obesity,2021,Under Treatment,0.7,High,0.8,High,0.9,High
+P1088,Robert Peters,40,Female,26,128,89,124.6,Never,98.2,Cardiovascular Disease,2023,Recovered,0.1,Low,0,Low,0.3,Moderate
+P1063,Christian Huff,18,Female,23.3,146,81,106.8,Former,98.5,Cardiovascular Disease,2024,Under Treatment,0.5,Moderate,0.1,Low,0.2,Low
+P1826,Heather Moore,42,Male,36.9,104,67,124.5,Current,98.7,Obesity,2024,Recovered,0.4,Moderate,0.4,Moderate,0.8,High
+P1716,Jeremy Santiago,84,Female,36.3,116,69,92.3,Never,97.5,Obesity,2023,Recovered,0.3,Moderate,0.4,Moderate,0.8,High
+P1351,Samantha Miller,28,Male,19.3,105,72,147,Current,98.1,Diabetes,2024,Recovered,0.4,Moderate,0.6,Moderate,0.2,Low
+P1936,Debra Hernandez,79,Male,32.5,113,63,151.2,Former,99.5,Obesity,2021,Recovered,0.7,High,0.8,High,0.9,High
+P1256,Rodney Wright,74,Female,22,134,90,136.8,Never,99.2,Cardiovascular Disease,2018,Recovered,0.6,Moderate,0.4,Moderate,0.4,Moderate
+P1635,Rebecca Ramirez,76,Female,26.4,114,64,172,Never,98.6,Diabetes,2023,Recovered,0.3,Moderate,0.6,Moderate,0.4,Moderate
+P1644,Melissa Rodriguez,59,Male,29.4,102,60,150,Current,98.8,Diabetes,2022,Recovered,0.6,Moderate,0.8,High,0.4,Moderate
+P1554,Tracy Gardner,69,Female,23.4,100,70,131,Never,98.4,Diabetes,2022,Under Treatment,0.3,Moderate,0.6,Moderate,0.4,Moderate
+P1959,Patricia Estrada,19,Female,38.5,112,67,124.3,Never,99.5,Obesity,2019,Recovered,0.1,Low,0.2,Low,0.6,Moderate
+P1168,Cheryl Smith DVM,57,Male,27.9,141,85,121.3,Never,98.5,Cardiovascular Disease,2024,Recovered,0.6,Moderate,0.3,Moderate,0.2,Low
+P1917,Carolyn Nguyen,55,Male,35.1,106,75,63.3,Former,98.8,Obesity,2022,Recovered,0.6,Moderate,0.6,Moderate,0.8,High
+P1528,Carolyn Johnson,21,Male,26.7,113,60,139,Current,99.4,Diabetes,2019,Critical,0.4,Moderate,0.6,Moderate,0.2,Low
+P1823,Cody Jenkins,65,Male,36.1,101,77,102.9,Former,98.1,Obesity,2018,Recovered,0.6,Moderate,0.6,Moderate,0.8,High
+P1985,Andrea Mitchell,83,Female,33.8,105,65,102.5,Former,99.7,Obesity,2021,Recovered,0.5,Moderate,0.5,Moderate,0.9,High
+P1816,Mr. Zachary Pittman,56,Male,38.9,114,78,79.8,Current,97.5,Obesity,2021,Recovered,0.6,Moderate,0.6,Moderate,0.8,High
+P1086,Paula Rich,42,Male,19.3,137,86,119.7,Former,99.7,Cardiovascular Disease,2021,Under Treatment,0.6,Moderate,0.2,Low,0.3,Moderate
+P1432,Frederick Conway,75,Male,28.7,108,70,143,Current,98.3,Diabetes,2022,Critical,0.6,Moderate,0.8,High,0.4,Moderate
+P1184,Kara Edwards,21,Male,25.3,123,87,105.1,Former,98.4,Cardiovascular Disease,2018,Recovered,0.4,Moderate,0.2,Low,0.1,Low
+P1978,Theresa Dennis MD,79,Female,36.4,100,60,91.1,Former,97.3,Obesity,2022,Recovered,0.5,Moderate,0.5,Moderate,0.9,High
+P1534,Amy Snyder,20,Female,22.7,106,74,170,Never,98.3,Diabetes,2024,Critical,0.1,Low,0.4,Moderate,0.2,Low
+P1294,Julie Lopez,69,Female,18.4,153,90,151.4,Never,97.9,Cardiovascular Disease,2022,Recovered,0.6,Moderate,0.4,Moderate,0.4,Moderate
+P1892,Jason Montoya,38,Male,32.6,113,78,97.9,Current,98.2,Obesity,2018,Under Treatment,0.4,Moderate,0.4,Moderate,0.6,Moderate
+P1425,Theresa Terrell,63,Female,23.5,111,71,167,Former,98.5,Diabetes,2018,Recovered,0.5,Moderate,0.7,High,0.5,Moderate
+P1713,Patrick Wilkinson,45,Female,38.5,107,77,122.3,Never,99.3,Obesity,2024,Recovered,0.1,Low,0.4,Moderate,0.8,High
+P1260,Isaac Mejia,58,Female,29.1,154,96,101,Former,98.7,Cardiovascular Disease,2018,Recovered,0.7,High,0.3,Moderate,0.4,Moderate
+P1237,Diana Rogers,57,Male,19.7,129,81,106.5,Former,98.8,Cardiovascular Disease,2018,Recovered,0.6,Moderate,0.4,Moderate,0.3,Moderate
+P1559,Katherine Gonzalez,75,Female,19.9,103,70,156,Never,97.8,Diabetes,2021,Under Treatment,0.3,Moderate,0.6,Moderate,0.4,Moderate
+P1583,Brendan Shaffer,22,Female,21.7,113,66,154,Current,98,Diabetes,2024,Critical,0.3,Moderate,0.5,Moderate,0.3,Moderate
+P1445,Jennifer Patterson,62,Male,28.3,102,67,161,Current,99.9,Diabetes,2020,Recovered,0.6,Moderate,0.8,High,0.4,Moderate
+P1867,Erika Peters,80,Male,36.1,119,65,111.8,Current,98.1,Obesity,2020,Under Treatment,0.6,Moderate,0.6,Moderate,0.8,High
+P1800,Kathleen Stevens,31,Female,38.6,119,70,99.7,Never,99.8,Obesity,2018,Recovered,0.1,Low,0.2,Low,0.6,Moderate
+P1599,Rickey Green,72,Female,20.2,118,73,173,Never,98.4,Diabetes,2020,Recovered,0.3,Moderate,0.6,Moderate,0.4,Moderate
+P1849,Nathaniel Brown,68,Male,39,105,79,109.1,Former,98.6,Obesity,2020,Recovered,0.6,Moderate,0.6,Moderate,0.8,High
+P1265,Joshua Haley,26,Female,19.1,146,81,66.7,Never,99.3,Cardiovascular Disease,2018,Critical,0.3,Moderate,0,Low,0.1,Low
+P1995,Brandon Barnett,35,Female,39.9,110,67,147.4,Current,99.5,Obesity,2020,Under Treatment,0.4,Moderate,0.5,Moderate,0.8,High
+P1529,Daniel Schmidt,45,Male,18.8,100,68,154,Former,98.5,Diabetes,2022,Under Treatment,0.4,Moderate,0.8,High,0.4,Moderate
+P1055,Jacqueline Blake,74,Female,24.6,155,95,121.1,Never,98.3,Cardiovascular Disease,2019,Under Treatment,0.5,Moderate,0.2,Low,0.3,Moderate
+P1120,Tina Dixon,27,Female,23.6,129,82,133.8,Former,98.6,Cardiovascular Disease,2024,Under Treatment,0.4,Moderate,0.3,Moderate,0.3,Moderate
+P1215,Bridget Novak,56,Female,27.2,153,88,84.5,Current,98.8,Cardiovascular Disease,2019,Critical,0.7,High,0.3,Moderate,0.4,Moderate
+P1025,Jenna King MD,41,Male,28,158,95,121.8,Current,99.2,Cardiovascular Disease,2018,Under Treatment,0.6,Moderate,0.2,Low,0.3,Moderate
+P1072,David Munoz,35,Male,24.7,140,89,103.3,Never,98.6,Cardiovascular Disease,2021,Critical,0.4,Moderate,0.1,Low,0,Low
+P1044,Sarah Nguyen,60,Female,19.2,150,95,131.2,Current,99,Cardiovascular Disease,2024,Recovered,0.8,High,0.5,Moderate,0.5,Moderate
+P1247,Renee Bender,52,Female,29.1,130,95,56.8,Former,99.7,Cardiovascular Disease,2018,Recovered,0.7,High,0.3,Moderate,0.4,Moderate
+P1721,Joshua Flores MD,76,Male,36.3,111,78,107.5,Former,98.9,Obesity,2021,Recovered,0.6,Moderate,0.6,Moderate,0.8,High
+P1281,Alexis Martinez,66,Male,25.5,156,83,94.9,Never,98.8,Cardiovascular Disease,2019,Recovered,0.6,Moderate,0.3,Moderate,0.2,Low
+P1893,Angela Conrad,33,Female,39.2,119,78,120.8,Former,97.5,Obesity,2018,Recovered,0.3,Moderate,0.3,Moderate,0.7,High
+P1914,Lawrence Flores,25,Male,37.2,110,63,121.8,Former,96.8,Obesity,2024,Recovered,0.4,Moderate,0.4,Moderate,0.6,Moderate
+P1810,Brianna Allen,60,Female,38.9,119,73,92.3,Former,98.9,Obesity,2024,Under Treatment,0.5,Moderate,0.5,Moderate,0.9,High
+P1244,Brian Thompson,75,Female,20.7,121,88,92.2,Never,98.5,Cardiovascular Disease,2023,Recovered,0.3,Moderate,0.2,Low,0.3,Moderate
+P1822,Belinda Jensen,18,Female,33.8,117,66,107.2,Current,98.2,Obesity,2022,Recovered,0.3,Moderate,0.3,Moderate,0.7,High
+P1321,Ashlee Potts,32,Female,21.6,138,85,87.6,Former,98.8,Cardiovascular Disease,2020,Recovered,0.5,Moderate,0.1,Low,0.2,Low
+P1643,Catherine Weaver,67,Female,27.3,112,70,158,Never,98.6,Diabetes,2021,Critical,0.3,Moderate,0.6,Moderate,0.4,Moderate
+P1158,Jeffrey Burke,52,Male,20.5,125,98,100.8,Current,99.4,Cardiovascular Disease,2023,Recovered,0.6,Moderate,0.4,Moderate,0.3,Moderate
+P1977,Stacey Bender,75,Female,37.4,117,69,37.3,Current,98.7,Obesity,2020,Recovered,0.5,Moderate,0.5,Moderate,0.9,High
+P1429,Andrew Gonzales,57,Female,27.2,101,65,178,Current,98.1,Diabetes,2020,Under Treatment,0.5,Moderate,0.7,High,0.5,Moderate
+P1941,Mr. Alan Marshall,68,Female,35.7,109,75,84,Current,99.3,Obesity,2018,Under Treatment,0.5,Moderate,0.5,Moderate,0.9,High
+P1462,Jason Strickland,67,Female,25.4,104,73,162,Former,98.4,Diabetes,2020,Recovered,0.5,Moderate,0.7,High,0.5,Moderate
+P1309,Kelly Johnson,51,Male,22.5,159,100,79.1,Never,99,Cardiovascular Disease,2022,Recovered,0.6,Moderate,0.3,Moderate,0.2,Low
+P1697,Eric Thomas,53,Male,25.7,111,70,138,Current,98.3,Diabetes,2024,Recovered,0.6,Moderate,0.8,High,0.4,Moderate
+P1060,Samantha Hicks,21,Male,18.7,121,91,143.2,Never,98.1,Cardiovascular Disease,2023,Critical,0.3,Moderate,0.3,Moderate,0.1,Low
+P1884,Cheyenne Ferguson,59,Male,32.8,102,66,117.8,Current,98.7,Obesity,2020,Recovered,0.6,Moderate,0.6,Moderate,0.8,High
+P1595,Austin Perez,62,Female,20.8,102,78,140,Never,98.6,Diabetes,2018,Recovered,0.3,Moderate,0.6,Moderate,0.4,Moderate
+P1767,Joshua King,42,Female,34.7,108,76,121.4,Current,98.9,Obesity,2022,Recovered,0.3,Moderate,0.3,Moderate,0.9,High
+P1649,Edward Moore,44,Male,23.5,104,62,180,Current,98.4,Diabetes,2019,Recovered,0.4,Moderate,0.6,Moderate,0.4,Moderate
+P1650,Cynthia Hernandez,23,Female,22.6,106,73,140,Former,97.3,Diabetes,2024,Under Treatment,0.3,Moderate,0.5,Moderate,0.3,Moderate
+P1865,Jeffrey Mckenzie,71,Female,38.3,102,73,81.1,Current,98.3,Obesity,2024,Recovered,0.5,Moderate,0.5,Moderate,0.9,High
+P1668,Emily Newman,22,Male,21,115,79,163,Never,99.2,Diabetes,2023,Recovered,0.2,Low,0.5,Moderate,0.1,Low
+P1298,Corey Jefferson,29,Female,19.4,155,81,100.3,Current,98.4,Cardiovascular Disease,2024,Recovered,0.5,Moderate,0.1,Low,0.2,Low
+P1689,Marcus Johnson,35,Female,27,103,73,177,Current,98.4,Diabetes,2020,Recovered,0.3,Moderate,0.5,Moderate,0.3,Moderate
+P1314,Sandra Andrews,49,Male,25.6,145,93,107.6,Current,99.3,Cardiovascular Disease,2018,Recovered,0.6,Moderate,0.4,Moderate,0.3,Moderate
+P1310,Benjamin Jacobs,47,Female,23.4,123,96,99.6,Current,98.1,Cardiovascular Disease,2024,Under Treatment,0.3,Moderate,0.3,Moderate,0.4,Moderate
+P1361,Jacob Wright,72,Female,22.4,111,68,172,Never,97.5,Diabetes,2024,Under Treatment,0.3,Moderate,0.6,Moderate,0.4,Moderate
+P1479,Kyle Smith,62,Female,20.2,114,63,132,Never,98.5,Diabetes,2019,Critical,0.3,Moderate,0.6,Moderate,0.4,Moderate
+P1110,Angel Kirby,46,Female,23.8,146,91,77.1,Never,98.3,Cardiovascular Disease,2019,Under Treatment,0.3,Moderate,0.2,Low,0.3,Moderate
+P1989,Kelly Ray,52,Male,39.3,114,71,129.4,Current,97.9,Obesity,2021,Under Treatment,0.7,High,0.8,High,0.9,High
+P1486,Lauren White,50,Male,19.8,116,66,148,Current,98.5,Diabetes,2022,Recovered,0.6,Moderate,0.8,High,0.4,Moderate
+P1363,William Baker,67,Female,18.3,102,69,152,Never,98.9,Diabetes,2020,Under Treatment,0.3,Moderate,0.6,Moderate,0.4,Moderate
+P1254,Michael Dixon,72,Male,28.7,154,87,73.3,Never,98.6,Cardiovascular Disease,2024,Under Treatment,0.6,Moderate,0.3,Moderate,0.2,Low
+P1259,Michelle James,44,Female,19.3,157,93,97.5,Current,98.8,Cardiovascular Disease,2024,Under Treatment,0.5,Moderate,0.1,Low,0.4,Moderate
+P1802,Mitchell Smith,75,Male,35,117,74,134.4,Former,99.9,Obesity,2018,Recovered,0.7,High,0.8,High,0.9,High
+P1677,Michael Contreras,67,Female,27.6,115,70,133,Current,98.4,Diabetes,2021,Recovered,0.5,Moderate,0.7,High,0.5,Moderate
+P1494,Kyle Sanders,18,Female,20.1,111,63,132,Never,98.8,Diabetes,2022,Under Treatment,0.1,Low,0.4,Moderate,0.2,Low
+P1670,Diana Maldonado,38,Female,21.5,108,79,172,Never,98.2,Diabetes,2021,Under Treatment,0.1,Low,0.4,Moderate,0.2,Low
+P1377,Lindsey Brown,60,Male,29,113,69,159,Former,98,Diabetes,2023,Critical,0.6,Moderate,0.8,High,0.4,Moderate
+P1526,Emily Harris,65,Male,24.3,119,68,133,Former,98.2,Diabetes,2022,Recovered,0.6,Moderate,0.8,High,0.4,Moderate
+P1845,Stephanie Hicks,79,Female,33.8,119,66,90.5,Current,98.3,Obesity,2024,Recovered,0.5,Moderate,0.5,Moderate,0.9,High
+P1137,Nancy Thompson,26,Male,26.6,150,94,143.3,Current,98.9,Cardiovascular Disease,2024,Recovered,0.7,High,0.4,Moderate,0.2,Low
+P1355,Dr. Hannah Reed PhD,35,Male,27.4,113,75,178,Never,100.2,Diabetes,2022,Under Treatment,0.2,Low,0.5,Moderate,0.1,Low
+P1365,Jonathan Williams,79,Female,22.6,103,69,132,Never,98.1,Diabetes,2024,Recovered,0.3,Moderate,0.6,Moderate,0.4,Moderate
+P1942,Miguel Joseph,56,Male,33.8,112,63,132.3,Never,98.3,Obesity,2020,Recovered,0.5,Moderate,0.7,High,0.8,High
+P1749,Sara Webb,34,Female,39.8,111,78,155.7,Current,98.6,Obesity,2022,Critical,0.4,Moderate,0.5,Moderate,0.8,High
+P1948,Scott White,53,Male,38.3,114,62,99.8,Never,98.9,Obesity,2021,Recovered,0.4,Moderate,0.5,Moderate,0.7,High
+P1829,Jason Middleton,37,Female,31,101,66,127.8,Current,98.8,Obesity,2022,Under Treatment,0.4,Moderate,0.5,Moderate,0.8,High
+P1656,Charles Brown,56,Female,22.9,103,71,165,Former,99.5,Diabetes,2024,Recovered,0.5,Moderate,0.7,High,0.5,Moderate
+P1199,Marissa Moore,78,Male,20.8,155,99,94.6,Never,96.9,Cardiovascular Disease,2020,Under Treatment,0.6,Moderate,0.3,Moderate,0.2,Low
+P1213,Kelly Mills,23,Male,28.9,125,100,71.6,Never,96.9,Cardiovascular Disease,2020,Recovered,0.2,Low,0.1,Low,0,Low
+P1408,Bruce Taylor,51,Male,28.3,117,71,127,Never,98.3,Diabetes,2023,Critical,0.4,Moderate,0.7,High,0.3,Moderate
+P1332,Barbara Berry,76,Female,19.1,146,83,127.8,Never,99.4,Cardiovascular Disease,2021,Critical,0.6,Moderate,0.4,Moderate,0.4,Moderate
+P1208,Joyce Rojas,77,Female,28.6,125,93,62.9,Current,97.5,Cardiovascular Disease,2019,Recovered,0.5,Moderate,0.3,Moderate,0.4,Moderate
+P1613,Brian Patterson,64,Female,28,118,67,175,Never,96.5,Diabetes,2019,Recovered,0.3,Moderate,0.6,Moderate,0.4,Moderate
+P1078,Jeffrey Newman,64,Female,22.5,157,88,120.9,Never,99,Cardiovascular Disease,2022,Recovered,0.5,Moderate,0.2,Low,0.3,Moderate
+P1029,Kaitlyn Diaz,57,Male,21.4,132,99,114.6,Former,98.8,Cardiovascular Disease,2023,Under Treatment,0.8,High,0.4,Moderate,0.3,Moderate
+P1535,Stacey Salazar,33,Female,20.5,112,67,138,Former,97.8,Diabetes,2018,Under Treatment,0.3,Moderate,0.5,Moderate,0.3,Moderate
+P1695,Brianna Johnson,80,Female,28.1,104,70,163,Former,97.9,Diabetes,2022,Recovered,0.5,Moderate,0.7,High,0.5,Moderate
+P1557,Nicholas Juarez,55,Male,25.5,106,78,148,Current,97.9,Diabetes,2023,Under Treatment,0.6,Moderate,0.8,High,0.4,Moderate
+P1836,Monica Brown,62,Female,33.8,102,65,86.2,Former,98.7,Obesity,2021,Recovered,0.5,Moderate,0.5,Moderate,0.9,High
+P1596,Matthew Singh,66,Female,19,119,70,168,Current,98.2,Diabetes,2021,Under Treatment,0.5,Moderate,0.7,High,0.5,Moderate
+P1165,Charles Vasquez,40,Male,19,155,100,90.7,Current,98.9,Cardiovascular Disease,2021,Critical,0.6,Moderate,0.2,Low,0.3,Moderate
+P1918,Maria Gray,81,Female,35.3,113,70,130.8,Current,96.6,Obesity,2021,Recovered,0.6,Moderate,0.7,High,1,High
+P1495,Jason Campos,42,Male,27,109,65,163,Former,98,Diabetes,2021,Recovered,0.4,Moderate,0.6,Moderate,0.4,Moderate
+P1824,Greg Townsend,21,Male,32,113,66,121.3,Never,97.8,Obesity,2023,Recovered,0.2,Low,0.3,Moderate,0.5,Moderate
+P1065,Erica Parks,76,Female,19.6,141,82,139.6,Current,98.4,Cardiovascular Disease,2023,Recovered,0.8,High,0.5,Moderate,0.5,Moderate
+P1141,Tommy Ashley,62,Female,20.5,134,88,80.5,Former,98.2,Cardiovascular Disease,2020,Recovered,0.7,High,0.3,Moderate,0.4,Moderate
+P1925,Brendan Larsen,58,Male,36,106,62,151.7,Former,99.2,Obesity,2019,Recovered,0.7,High,0.8,High,0.9,High
+P1827,Teresa Chandler,21,Female,32.4,114,75,148.1,Former,97.3,Obesity,2024,Recovered,0.4,Moderate,0.5,Moderate,0.8,High
+P1655,Katie Gates,31,Male,23.3,112,68,137,Never,98.6,Diabetes,2021,Recovered,0.2,Low,0.5,Moderate,0.1,Low
+P1331,Charles Cordova,45,Female,26.5,141,81,154.5,Current,99,Cardiovascular Disease,2018,Recovered,0.6,Moderate,0.5,Moderate,0.5,Moderate
+P1664,Jennifer Bartlett,55,Female,21.4,107,69,151,Never,99.9,Diabetes,2024,Recovered,0.3,Moderate,0.6,Moderate,0.4,Moderate
+P1249,Brittany Parrish,34,Male,21.2,152,86,96.9,Former,98.3,Cardiovascular Disease,2023,Recovered,0.6,Moderate,0.2,Low,0.1,Low
+P1907,George Tanner,70,Male,34.7,113,70,91.6,Former,98.8,Obesity,2018,Under Treatment,0.6,Moderate,0.6,Moderate,0.8,High
+P1708,Edwin Landry,24,Female,39.7,101,69,128,Never,97.3,Obesity,2018,Under Treatment,0.2,Low,0.4,Moderate,0.7,High
+P1305,Wanda Austin,34,Female,20,127,83,83.7,Current,96.9,Cardiovascular Disease,2018,Recovered,0.3,Moderate,0.1,Low,0.2,Low
+P1734,April Tran,21,Male,36,117,79,128.9,Never,99.2,Obesity,2020,Recovered,0.3,Moderate,0.5,Moderate,0.6,Moderate
+P1975,Victoria Taylor,55,Female,34.6,106,78,144.3,Current,98.6,Obesity,2023,Under Treatment,0.6,Moderate,0.7,High,1,High
+P1049,Jessica Houston,64,Male,19.6,149,100,127.4,Never,99.4,Cardiovascular Disease,2018,Critical,0.7,High,0.5,Moderate,0.3,Moderate
+P1896,Stephanie Stevens,29,Male,31.5,106,79,117.1,Former,97.6,Obesity,2021,Recovered,0.4,Moderate,0.4,Moderate,0.6,Moderate
+P1002,Shannon Grimes,48,Female,21.4,156,85,85.3,Current,99,Cardiovascular Disease,2022,Recovered,0.5,Moderate,0.3,Moderate,0.4,Moderate
+P1544,Michael Watson,42,Female,28.4,114,73,134,Never,99.9,Diabetes,2018,Recovered,0.1,Low,0.4,Moderate,0.4,Moderate
+P1350,Eric Thompson,37,Male,19,109,76,164,Never,98.9,Diabetes,2020,Recovered,0.2,Low,0.5,Moderate,0.1,Low
+P1904,Brian White,83,Male,34.6,110,66,129.5,Never,98.8,Obesity,2024,Recovered,0.5,Moderate,0.7,High,0.8,High
+P1536,Ronald Nelson,69,Male,20.2,114,62,170,Current,98.6,Diabetes,2023,Recovered,0.6,Moderate,0.8,High,0.4,Moderate
+P1344,Matthew Wong,44,Female,24.4,134,97,99.6,Never,97.5,Cardiovascular Disease,2020,Under Treatment,0.3,Moderate,0,Low,0.3,Moderate
+P1994,Frank Shannon,75,Female,33.3,112,74,59.4,Current,99.5,Obesity,2018,Recovered,0.5,Moderate,0.5,Moderate,0.9,High
+P1481,Shannon Moore,76,Male,21,109,68,152,Former,98.2,Diabetes,2023,Recovered,0.6,Moderate,0.8,High,0.4,Moderate
+P1575,Angela Barnett DVM,28,Female,23.6,112,72,179,Former,99,Diabetes,2022,Recovered,0.3,Moderate,0.5,Moderate,0.3,Moderate
+P1033,Theodore Richardson,59,Female,24.6,151,86,78,Never,97.5,Cardiovascular Disease,2018,Recovered,0.5,Moderate,0.2,Low,0.3,Moderate
+P1031,John Patterson,54,Female,25.7,151,82,114.7,Current,97.8,Cardiovascular Disease,2020,Recovered,0.7,High,0.3,Moderate,0.4,Moderate
+P1231,Richard Mcbride,82,Female,18.9,144,94,135.2,Never,99.6,Cardiovascular Disease,2019,Recovered,0.6,Moderate,0.4,Moderate,0.4,Moderate
+P1963,Deanna Romero,70,Male,32.2,112,69,78.6,Current,98.4,Obesity,2021,Under Treatment,0.6,Moderate,0.6,Moderate,0.8,High
+P1192,Russell Moss,38,Male,28.7,128,100,114.6,Never,99.6,Cardiovascular Disease,2024,Recovered,0.2,Low,0.1,Low,0,Low
+P1333,Timothy Perez,50,Male,22.8,155,85,133.4,Former,98.5,Cardiovascular Disease,2020,Under Treatment,0.9,High,0.6,Moderate,0.4,Moderate
+P1003,Joyce Mcgee,75,Male,25.2,157,99,110.3,Former,97.3,Cardiovascular Disease,2023,Critical,0.8,High,0.4,Moderate,0.3,Moderate
+P1204,Lisa Lester,69,Female,27.6,143,89,181.7,Never,99.2,Cardiovascular Disease,2018,Recovered,0.6,Moderate,0.4,Moderate,0.4,Moderate
+P1514,Eric Sampson,70,Female,19.3,115,66,136,Current,98.2,Diabetes,2021,Recovered,0.5,Moderate,0.7,High,0.5,Moderate
+P1799,Shane Howard,42,Female,32.4,102,65,136.5,Current,99.1,Obesity,2018,Recovered,0.4,Moderate,0.5,Moderate,1,High
+P1306,Teresa Mcgrath,39,Female,28.7,123,97,105.7,Former,98.6,Cardiovascular Disease,2023,Under Treatment,0.3,Moderate,0.1,Low,0.2,Low
+P1109,Joseph Robles,65,Male,22.8,158,91,129.3,Former,97.5,Cardiovascular Disease,2018,Critical,0.9,High,0.6,Moderate,0.4,Moderate
+P1430,Patricia Hanson,62,Female,26.9,111,71,132,Former,98.7,Diabetes,2019,Under Treatment,0.5,Moderate,0.7,High,0.5,Moderate
+P1077,Mary Martinez,68,Male,21.8,160,81,91.7,Never,100.1,Cardiovascular Disease,2021,Recovered,0.6,Moderate,0.3,Moderate,0.2,Low
+P1084,Devin Harrell,43,Female,28.1,132,98,115.7,Never,98.9,Cardiovascular Disease,2021,Under Treatment,0.3,Moderate,0,Low,0.3,Moderate
+P1286,Christopher Clark,56,Female,27.2,132,82,63.6,Never,98.6,Cardiovascular Disease,2023,Recovered,0.5,Moderate,0.2,Low,0.3,Moderate
+P1082,William Peters,48,Male,28,157,83,125.1,Current,99.4,Cardiovascular Disease,2024,Recovered,0.6,Moderate,0.4,Moderate,0.3,Moderate
+P1991,Mrs. Laura Smith,43,Female,34.1,107,69,117.5,Current,98.7,Obesity,2019,Recovered,0.3,Moderate,0.3,Moderate,0.9,High
+P1789,Bryan Simpson,77,Female,31.8,111,64,126,Current,98.7,Obesity,2020,Recovered,0.6,Moderate,0.7,High,1,High
+P1894,Candace Gill,64,Male,34.8,112,75,136.5,Never,97.8,Obesity,2018,Under Treatment,0.5,Moderate,0.7,High,0.8,High
+P1398,Deborah Reed,78,Female,20.1,106,72,158,Former,98.8,Diabetes,2022,Recovered,0.5,Moderate,0.7,High,0.5,Moderate
+P1323,Katelyn Esparza,77,Male,20.7,152,86,113.7,Current,99.3,Cardiovascular Disease,2018,Recovered,0.8,High,0.4,Moderate,0.3,Moderate
+P1519,Jacqueline Foster,83,Female,27.7,112,63,144,Current,98,Diabetes,2018,Recovered,0.5,Moderate,0.7,High,0.5,Moderate
+P1916,Vanessa Fleming,61,Male,34.8,117,78,92.2,Current,99.6,Obesity,2020,Under Treatment,0.6,Moderate,0.6,Moderate,0.8,High
+P1922,Laura Smith,67,Male,31.6,103,61,139.7,Former,98.5,Obesity,2018,Under Treatment,0.7,High,0.8,High,0.9,High
+P1005,Connor Williamson,76,Female,22.8,125,92,145.9,Current,98,Cardiovascular Disease,2019,Recovered,0.6,Moderate,0.5,Moderate,0.5,Moderate
+P1731,Duane Carter,31,Female,39.1,100,64,104,Never,99.3,Obesity,2019,Recovered,0.1,Low,0.2,Low,0.6,Moderate
+P1465,Grace Clark,29,Male,26.7,100,76,134,Former,98.4,Diabetes,2021,Recovered,0.4,Moderate,0.6,Moderate,0.2,Low
+P1097,George Bennett,41,Male,26,157,90,87.4,Current,99.1,Cardiovascular Disease,2023,Critical,0.6,Moderate,0.2,Low,0.3,Moderate
+P1266,Randall Bentley,27,Female,18.3,133,94,139.3,Former,98.4,Cardiovascular Disease,2024,Recovered,0.6,Moderate,0.3,Moderate,0.3,Moderate
+P1357,Kevin Kaufman,83,Female,28.4,104,67,165,Current,98.6,Diabetes,2022,Recovered,0.5,Moderate,0.7,High,0.5,Moderate
+P1868,Robert Moreno,42,Male,40,108,63,158.5,Never,98.9,Obesity,2018,Recovered,0.3,Moderate,0.5,Moderate,0.8,High
+P1798,John Jackson,50,Male,34.6,117,75,88,Former,98.8,Obesity,2018,Recovered,0.6,Moderate,0.6,Moderate,0.8,High
+P1380,Melissa White,61,Male,20.3,117,75,154,Never,97.2,Diabetes,2020,Under Treatment,0.4,Moderate,0.7,High,0.3,Moderate
+P1631,Anthony Woodward,82,Female,20,110,61,170,Never,97.8,Diabetes,2023,Recovered,0.3,Moderate,0.6,Moderate,0.4,Moderate
+P1381,Leslie Adams,40,Male,22.4,116,67,139,Former,99.3,Diabetes,2019,Recovered,0.4,Moderate,0.6,Moderate,0.4,Moderate
+P1490,Scott Ruiz MD,50,Female,23.3,107,78,154,Never,98.5,Diabetes,2022,Recovered,0.3,Moderate,0.6,Moderate,0.4,Moderate
+P1118,Joshua Harris,26,Male,20.2,157,90,88.2,Never,98.2,Cardiovascular Disease,2021,Recovered,0.4,Moderate,0.1,Low,0,Low
+P1900,Mr. Ryan Young,45,Female,31.6,106,66,132,Former,97.6,Obesity,2019,Critical,0.4,Moderate,0.7,High,1,High
+P1250,Stephen Cook,48,Male,20.3,135,97,128,Current,97.8,Cardiovascular Disease,2023,Recovered,0.7,High,0.6,Moderate,0.4,Moderate
+P1523,Stephanie Bryant,38,Female,21.5,100,75,139,Never,97.2,Diabetes,2024,Under Treatment,0.1,Low,0.4,Moderate,0.2,Low
+P1009,Kara Medina,77,Male,21.1,156,98,143.9,Never,98.5,Cardiovascular Disease,2021,Under Treatment,0.7,High,0.5,Moderate,0.3,Moderate
+P1196,Morgan Harris,62,Male,21.9,151,86,139.3,Former,98.2,Cardiovascular Disease,2024,Recovered,0.9,High,0.6,Moderate,0.4,Moderate
+P1603,Heather Long,34,Male,28.7,109,61,180,Current,97.9,Diabetes,2020,Recovered,0.4,Moderate,0.6,Moderate,0.2,Low
+P1081,Scott Stewart,74,Female,29.4,145,89,112,Never,98.6,Cardiovascular Disease,2020,Recovered,0.5,Moderate,0.2,Low,0.3,Moderate
+P1783,Michael Howard,50,Male,32.9,113,79,123.9,Current,98.9,Obesity,2018,Under Treatment,0.6,Moderate,0.6,Moderate,0.8,High
+P1587,Edward Hughes,40,Male,18.1,108,61,174,Never,100.1,Diabetes,2024,Recovered,0.2,Low,0.5,Moderate,0.3,Moderate
+P1797,Michael Johnson,44,Female,38.3,107,67,110.8,Never,97.5,Obesity,2023,Recovered,0.1,Low,0.2,Low,0.8,High
+P1239,Tabitha Dean,72,Male,27.3,121,85,56.2,Current,99.4,Cardiovascular Disease,2022,Recovered,0.6,Moderate,0.4,Moderate,0.3,Moderate
+P1290,Alexis Lin,61,Male,27,133,99,131.9,Former,99.3,Cardiovascular Disease,2021,Under Treatment,0.9,High,0.6,Moderate,0.4,Moderate
+P1211,Jacob Parker,71,Male,22.6,159,89,71,Current,98.1,Cardiovascular Disease,2019,Recovered,0.8,High,0.4,Moderate,0.3,Moderate
+P1717,Tiffany Bailey,33,Female,31.7,113,77,147.6,Current,98.7,Obesity,2023,Recovered,0.4,Moderate,0.5,Moderate,0.8,High
+P1359,Brandi Lopez,69,Male,18.8,117,71,167,Current,98.3,Diabetes,2023,Recovered,0.6,Moderate,0.8,High,0.4,Moderate
+P1449,Andrew Sharp,65,Female,26.7,102,60,159,Current,98.7,Diabetes,2020,Recovered,0.5,Moderate,0.7,High,0.5,Moderate
+P1227,Lisa Sellers,21,Female,22.4,123,91,94.3,Never,99.7,Cardiovascular Disease,2024,Under Treatment,0.1,Low,0,Low,0.1,Low
+P1950,Megan Montes,44,Male,33,117,79,102.8,Former,99,Obesity,2018,Recovered,0.4,Moderate,0.4,Moderate,0.8,High
+P1946,Margaret Mooney,62,Female,34.2,119,62,145.5,Never,99,Obesity,2018,Under Treatment,0.4,Moderate,0.6,Moderate,0.9,High
+P1796,Stacey Romero,49,Female,38.6,119,75,47.8,Former,98.3,Obesity,2021,Under Treatment,0.3,Moderate,0.5,Moderate,0.9,High
+P1501,Kelsey Stokes,29,Male,23.3,106,69,171,Current,97.6,Diabetes,2020,Recovered,0.4,Moderate,0.6,Moderate,0.2,Low
+P1464,Robert Madden,49,Male,18.3,116,75,156,Former,98.5,Diabetes,2023,Under Treatment,0.4,Moderate,0.8,High,0.4,Moderate
+P1362,David King,69,Female,25.4,108,70,161,Never,99.4,Diabetes,2022,Recovered,0.3,Moderate,0.6,Moderate,0.4,Moderate
+P1468,John Tyler,18,Male,18.8,116,79,152,Former,97.5,Diabetes,2020,Recovered,0.4,Moderate,0.6,Moderate,0.2,Low
+P1935,Becky Brewer,49,Male,36.9,114,76,151.9,Never,97.9,Obesity,2021,Under Treatment,0.3,Moderate,0.7,High,0.8,High
+P1428,Alyssa Anderson,54,Male,26.1,103,77,151,Never,98.7,Diabetes,2021,Recovered,0.4,Moderate,0.7,High,0.3,Moderate
+P1007,Shannon Chang,25,Male,24.5,138,84,81.2,Current,97.9,Cardiovascular Disease,2020,Under Treatment,0.6,Moderate,0.2,Low,0.1,Low
+P1155,Brandon Brady,19,Female,24,152,93,138.4,Current,98,Cardiovascular Disease,2021,Recovered,0.6,Moderate,0.3,Moderate,0.3,Moderate
+P1541,Joan Garrison,64,Female,28.5,112,77,169,Current,98.3,Diabetes,2020,Critical,0.5,Moderate,0.7,High,0.5,Moderate
+P1440,Kelly Oneill,53,Male,28.7,116,65,140,Former,97.6,Diabetes,2019,Recovered,0.6,Moderate,0.8,High,0.4,Moderate
+P1482,Anita Williams,74,Male,26.1,118,63,171,Never,97.9,Diabetes,2020,Recovered,0.4,Moderate,0.7,High,0.3,Moderate
+P1422,Ryan Anderson,79,Male,25.5,102,68,144,Former,99.1,Diabetes,2024,Recovered,0.6,Moderate,0.8,High,0.4,Moderate
+P1778,Dawn Braun,65,Female,31,116,75,137.5,Current,97.7,Obesity,2020,Under Treatment,0.6,Moderate,0.7,High,1,High
+P1949,Ricardo Welch,22,Female,32.9,102,73,136.5,Former,97.5,Obesity,2021,Under Treatment,0.4,Moderate,0.5,Moderate,0.8,High
+P1334,Robert Coleman,78,Male,19.1,158,88,123.3,Never,98.2,Cardiovascular Disease,2024,Recovered,0.6,Moderate,0.3,Moderate,0.2,Low
+P1576,Christopher Hernandez,38,Male,22,100,79,180,Former,99.1,Diabetes,2021,Under Treatment,0.4,Moderate,0.6,Moderate,0.2,Low
+P1934,Patrick Carr,52,Female,35.5,101,64,154,Never,98.5,Obesity,2018,Recovered,0.4,Moderate,0.6,Moderate,0.9,High
+P1567,Shannon Baker,79,Male,22.8,107,66,164,Never,98.3,Diabetes,2018,Recovered,0.4,Moderate,0.7,High,0.3,Moderate
+P1594,Ashley Holmes,76,Female,28.5,105,65,151,Former,98.6,Diabetes,2024,Under Treatment,0.5,Moderate,0.7,High,0.5,Moderate
+P1530,Maria Burgess,83,Female,26.5,115,66,171,Current,97.4,Diabetes,2019,Under Treatment,0.5,Moderate,0.7,High,0.5,Moderate
+P1581,Edward Webster PhD,64,Male,26.9,109,71,137,Current,98.9,Diabetes,2018,Under Treatment,0.6,Moderate,0.8,High,0.4,Moderate
+P1707,Denise Cook,69,Female,35,101,63,84.6,Current,98.9,Obesity,2020,Under Treatment,0.5,Moderate,0.5,Moderate,0.9,High
+P1448,Eric Powell,84,Male,25.1,111,69,173,Never,98.3,Diabetes,2021,Recovered,0.4,Moderate,0.7,High,0.3,Moderate
+P1453,Mrs. Brittany Tucker,25,Female,25.4,119,73,137,Former,99.3,Diabetes,2018,Under Treatment,0.3,Moderate,0.5,Moderate,0.3,Moderate
+P1228,Derrick Bennett,19,Male,25,158,98,108.7,Former,97.8,Cardiovascular Disease,2018,Recovered,0.6,Moderate,0.2,Low,0.1,Low
+P1352,Kimberly Smith,39,Female,29,102,67,148,Never,99.4,Diabetes,2019,Recovered,0.1,Low,0.4,Moderate,0.2,Low
+P1728,Johnny Vasquez,63,Male,39,100,61,138,Never,98.7,Obesity,2024,Recovered,0.5,Moderate,0.7,High,0.8,High
+P1212,Barbara Baird,67,Female,20.1,127,93,168,Current,98.4,Cardiovascular Disease,2024,Recovered,0.6,Moderate,0.5,Moderate,0.5,Moderate
+P1079,Heather Mckenzie,52,Male,25.7,146,90,114.9,Current,98.6,Cardiovascular Disease,2023,Recovered,0.8,High,0.4,Moderate,0.3,Moderate
+P1148,Deborah Rogers,38,Female,22.8,124,86,87.4,Current,98.5,Cardiovascular Disease,2019,Recovered,0.3,Moderate,0.1,Low,0.2,Low
+P1302,Jesse York,79,Female,29.5,139,82,71.3,Current,99.5,Cardiovascular Disease,2020,Recovered,0.7,High,0.3,Moderate,0.4,Moderate
+P1628,Tyler Johnson,72,Female,19.4,117,67,153,Former,97.8,Diabetes,2024,Recovered,0.5,Moderate,0.7,High,0.5,Moderate
+P1777,Evan Beck,47,Female,32.8,112,79,137.6,Never,98.1,Obesity,2021,Recovered,0.2,Low,0.6,Moderate,0.9,High
+P1506,Jennifer Brooks,24,Female,26.8,100,68,133,Current,99.3,Diabetes,2019,Recovered,0.3,Moderate,0.5,Moderate,0.3,Moderate
+P1342,Jesse Ferguson,78,Female,27.4,130,99,109.9,Never,98.2,Cardiovascular Disease,2018,Recovered,0.5,Moderate,0.2,Low,0.3,Moderate
+P1485,Austin Barnes,58,Male,27.1,100,60,141,Former,99.2,Diabetes,2021,Under Treatment,0.6,Moderate,0.8,High,0.4,Moderate
+P1711,Barbara Williams,72,Female,37.1,115,64,82.7,Current,99.8,Obesity,2021,Under Treatment,0.5,Moderate,0.5,Moderate,0.9,High
+P1133,Kayla Miller MD,77,Female,18.9,151,99,130.9,Current,98.3,Cardiovascular Disease,2018,Under Treatment,0.8,High,0.5,Moderate,0.5,Moderate
+P1703,Eileen Ward,23,Female,39.5,102,76,132.8,Former,99.1,Obesity,2019,Recovered,0.4,Moderate,0.5,Moderate,0.8,High
+P1311,Christopher Chandler,32,Female,28,122,81,71.4,Never,97.8,Cardiovascular Disease,2018,Under Treatment,0.1,Low,0,Low,0.1,Low
+P1722,John Wu,68,Male,31.5,107,72,149.7,Former,99.1,Obesity,2023,Recovered,0.7,High,0.8,High,0.9,High
+P1629,Robert Wood,60,Male,21.5,107,63,165,Former,98.7,Diabetes,2021,Recovered,0.6,Moderate,0.8,High,0.4,Moderate
+P1000,Robert Harris,47,Male,24.6,155,89,145,Never,98.9,Cardiovascular Disease,2022,Recovered,0.5,Moderate,0.5,Moderate,0.3,Moderate
+P1316,Natalie Rios,40,Female,25.3,125,87,76.4,Never,98.1,Cardiovascular Disease,2022,Under Treatment,0.1,Low,0,Low,0.3,Moderate
+P1706,Hannah Rasmussen MD,55,Female,34.8,110,72,75.9,Current,97.4,Obesity,2020,Recovered,0.5,Moderate,0.5,Moderate,0.9,High
+P1547,Brian Webb,40,Male,28.4,106,62,170,Never,99,Diabetes,2024,Recovered,0.2,Low,0.5,Moderate,0.3,Moderate
+P1872,Lisa Newton,80,Female,35.9,118,79,122.6,Current,97.2,Obesity,2018,Recovered,0.5,Moderate,0.5,Moderate,0.9,High
+P1532,Kenneth Quinn,84,Male,20.4,106,79,176,Current,98.4,Diabetes,2018,Under Treatment,0.6,Moderate,0.8,High,0.4,Moderate
+P1477,Maurice Calderon,19,Female,25.4,110,67,155,Current,99.3,Diabetes,2020,Under Treatment,0.3,Moderate,0.5,Moderate,0.3,Moderate
+P1404,Heather Mahoney,40,Male,18.6,115,78,137,Former,98.7,Diabetes,2020,Recovered,0.4,Moderate,0.6,Moderate,0.4,Moderate
+P1172,Melinda Murphy,69,Female,28.4,147,99,84.3,Former,100,Cardiovascular Disease,2020,Recovered,0.7,High,0.3,Moderate,0.4,Moderate
+P1125,Luis Weaver,78,Male,26.9,139,89,140.8,Never,99.3,Cardiovascular Disease,2021,Recovered,0.7,High,0.5,Moderate,0.3,Moderate
+P1394,Brittany Montgomery,29,Female,24.7,112,71,129,Never,98.1,Diabetes,2023,Under Treatment,0.1,Low,0.4,Moderate,0.2,Low
+P1420,James Anderson,61,Male,18.6,117,77,149,Former,98.6,Diabetes,2018,Recovered,0.6,Moderate,0.8,High,0.4,Moderate
+P1552,Sara Hudson,32,Female,22,118,62,171,Former,98.6,Diabetes,2021,Under Treatment,0.3,Moderate,0.5,Moderate,0.3,Moderate
+P1903,Laura Lopez,72,Female,36.3,107,68,149.8,Former,97.5,Obesity,2020,Recovered,0.6,Moderate,0.7,High,1,High
+P1090,Jessica Hawkins,63,Female,26.3,156,83,127,Current,97.9,Cardiovascular Disease,2018,Under Treatment,0.8,High,0.5,Moderate,0.5,Moderate
+P1939,Abigail Whitehead,56,Female,31.3,101,64,106.6,Former,98.2,Obesity,2021,Recovered,0.5,Moderate,0.5,Moderate,0.9,High
+P1181,Nicholas Vega,32,Male,24.9,138,94,97,Current,97.2,Cardiovascular Disease,2023,Recovered,0.6,Moderate,0.2,Low,0.1,Low
+P1274,Angela Merritt,66,Female,29.2,146,95,101.5,Former,98.6,Cardiovascular Disease,2021,Recovered,0.7,High,0.3,Moderate,0.4,Moderate
+P1895,Wanda Munoz,50,Female,37.8,101,75,120.7,Current,98.4,Obesity,2023,Recovered,0.5,Moderate,0.5,Moderate,0.9,High
+P1069,Christopher Sexton,52,Female,19.8,153,92,111.9,Former,97.4,Cardiovascular Disease,2020,Recovered,0.7,High,0.3,Moderate,0.4,Moderate
+P1291,Donald Campbell,34,Male,21.9,135,98,95.2,Never,98.9,Cardiovascular Disease,2023,Under Treatment,0.4,Moderate,0.1,Low,0,Low
+P1131,William Howard,19,Female,23.3,141,89,105.9,Current,99.1,Cardiovascular Disease,2018,Recovered,0.5,Moderate,0.1,Low,0.2,Low
+P1300,Tammy Wong,40,Male,26.6,132,81,112,Current,98.8,Cardiovascular Disease,2020,Under Treatment,0.6,Moderate,0.2,Low,0.3,Moderate
+P1424,James Williams,60,Female,23.9,114,61,163,Never,98.4,Diabetes,2018,Under Treatment,0.3,Moderate,0.6,Moderate,0.4,Moderate
+P1326,Amanda Nguyen,30,Male,28.2,147,91,121.5,Never,99,Cardiovascular Disease,2022,Recovered,0.4,Moderate,0.1,Low,0,Low
+P1144,Keith Marsh,30,Female,20.1,121,96,85.5,Current,99.1,Cardiovascular Disease,2019,Under Treatment,0.3,Moderate,0.1,Low,0.2,Low
+P1423,Bryan Russo,46,Male,19.1,102,77,128,Current,98.8,Diabetes,2023,Under Treatment,0.4,Moderate,0.8,High,0.4,Moderate
+P1580,Christopher Fuller,39,Female,19.9,118,68,171,Current,98,Diabetes,2019,Recovered,0.3,Moderate,0.5,Moderate,0.3,Moderate
+P1135,Wanda Kim,76,Male,19.2,156,93,65.2,Never,98.8,Cardiovascular Disease,2019,Under Treatment,0.6,Moderate,0.3,Moderate,0.2,Low
+P1450,Stephanie Savage,34,Male,20,118,74,179,Never,99.4,Diabetes,2023,Recovered,0.2,Low,0.5,Moderate,0.1,Low
+P1164,Jessica Anthony,35,Female,29.4,125,96,92.3,Current,98.2,Cardiovascular Disease,2020,Recovered,0.3,Moderate,0.1,Low,0.2,Low
+P1028,Melinda Palmer,19,Male,22.9,121,86,158.8,Current,100.1,Cardiovascular Disease,2022,Under Treatment,0.5,Moderate,0.4,Moderate,0.2,Low
+P1773,Debbie Green,27,Male,32.4,104,68,96.9,Current,98.2,Obesity,2018,Recovered,0.4,Moderate,0.4,Moderate,0.6,Moderate
+P1193,Jeffrey Thompson,37,Female,23.9,141,88,114.4,Current,98.6,Cardiovascular Disease,2021,Recovered,0.5,Moderate,0.1,Low,0.2,Low
+P1388,Brian Castaneda,81,Female,23,119,67,158,Never,98.1,Diabetes,2018,Recovered,0.3,Moderate,0.6,Moderate,0.4,Moderate
+P1852,Beth Frazier,21,Female,36.4,114,78,113.3,Current,98.8,Obesity,2021,Under Treatment,0.3,Moderate,0.3,Moderate,0.7,High
+P1169,Melinda Keller,38,Male,23.3,153,93,108.1,Never,97.4,Cardiovascular Disease,2018,Critical,0.4,Moderate,0.1,Low,0,Low
+P1705,Michael Shepard,24,Male,37.5,117,70,80.1,Current,98.2,Obesity,2023,Recovered,0.4,Moderate,0.4,Moderate,0.6,Moderate
+P1140,Diana Brown,64,Female,23.2,160,95,146.3,Never,97.8,Cardiovascular Disease,2022,Under Treatment,0.6,Moderate,0.4,Moderate,0.4,Moderate
+P1173,Roberta Miranda,22,Male,27.4,143,92,155.2,Never,98.7,Cardiovascular Disease,2021,Critical,0.5,Moderate,0.3,Moderate,0.1,Low
+P1006,Patrick Waters,53,Female,27.4,155,81,67.9,Current,99.3,Cardiovascular Disease,2024,Recovered,0.7,High,0.3,Moderate,0.4,Moderate
+P1745,Mary Wallace,40,Male,34.5,103,62,84.4,Current,99.1,Obesity,2020,Recovered,0.4,Moderate,0.4,Moderate,0.8,High
+P1478,Laura Wright,41,Female,26.2,105,67,159,Never,96.9,Diabetes,2018,Under Treatment,0.1,Low,0.4,Moderate,0.4,Moderate
+P1073,Eddie Torres MD,55,Female,24.3,126,84,85.9,Current,100,Cardiovascular Disease,2018,Under Treatment,0.5,Moderate,0.3,Moderate,0.4,Moderate
+P1910,Brianna Garcia,20,Female,37.6,119,72,122.6,Former,98.8,Obesity,2021,Under Treatment,0.3,Moderate,0.3,Moderate,0.7,High
+P1813,Cameron Hensley,35,Female,34.6,111,68,91.8,Never,98.1,Obesity,2020,Recovered,0.1,Low,0.2,Low,0.6,Moderate
+P1238,Alicia Wagner,67,Male,23.8,128,90,164.1,Former,98.7,Cardiovascular Disease,2020,Recovered,0.7,High,0.6,Moderate,0.4,Moderate
+P1145,John Williams,63,Male,19,157,90,139.8,Never,98.7,Cardiovascular Disease,2023,Recovered,0.7,High,0.5,Moderate,0.3,Moderate
+P1792,Ashlee Johnson,23,Female,31.3,110,63,115.3,Current,98.1,Obesity,2024,Recovered,0.3,Moderate,0.3,Moderate,0.7,High
+P1234,Tara Vincent,63,Male,26.2,125,93,135.7,Former,98.7,Cardiovascular Disease,2023,Recovered,0.7,High,0.6,Moderate,0.4,Moderate
+P1220,Sarah Anderson,64,Male,28.7,132,90,137.6,Current,98.2,Cardiovascular Disease,2023,Under Treatment,0.9,High,0.6,Moderate,0.4,Moderate
+P1923,Debra Richards,49,Female,31.7,106,63,95.9,Never,98.3,Obesity,2023,Recovered,0.1,Low,0.4,Moderate,0.8,High
+P1500,Tanya West,70,Female,19.6,110,61,141,Current,98.1,Diabetes,2023,Under Treatment,0.5,Moderate,0.7,High,0.5,Moderate
+P1132,Craig Webb,36,Female,23.3,133,84,112,Current,97.6,Cardiovascular Disease,2023,Recovered,0.5,Moderate,0.1,Low,0.2,Low
+P1990,April Thompson,49,Male,36.3,112,78,131.5,Former,98.7,Obesity,2022,Recovered,0.5,Moderate,0.8,High,0.9,High
+P1774,Tonya Butler,61,Female,35.4,100,79,113.5,Never,99,Obesity,2020,Recovered,0.3,Moderate,0.4,Moderate,0.8,High
+P1185,Sean Singleton,25,Female,22.2,155,90,70.6,Current,99,Cardiovascular Disease,2023,Recovered,0.5,Moderate,0.1,Low,0.2,Low
+P1041,Tina Phillips,76,Male,23.1,129,86,89.9,Former,99.2,Cardiovascular Disease,2020,Recovered,0.6,Moderate,0.4,Moderate,0.3,Moderate
+P1696,Brittany Brown,57,Female,20.4,101,68,180,Never,98.8,Diabetes,2020,Critical,0.3,Moderate,0.6,Moderate,0.4,Moderate
+P1108,Victoria Brown,69,Male,19.7,155,99,108.1,Current,98.2,Cardiovascular Disease,2019,Under Treatment,0.8,High,0.4,Moderate,0.3,Moderate
+P1588,Monica Russo,64,Female,23.3,102,72,179,Former,99.2,Diabetes,2022,Recovered,0.5,Moderate,0.7,High,0.5,Moderate
+P1056,Ana Dalton,20,Male,25.9,144,99,75.4,Former,97.6,Cardiovascular Disease,2023,Recovered,0.6,Moderate,0.2,Low,0.1,Low
+P1405,Cassandra Buchanan,46,Male,28.5,110,65,177,Never,98,Diabetes,2018,Critical,0.2,Low,0.7,High,0.3,Moderate
+P1442,Alexander Mckay,29,Male,26.8,116,77,180,Current,97.9,Diabetes,2021,Recovered,0.4,Moderate,0.6,Moderate,0.2,Low
+P1757,Crystal Smith,62,Female,35.9,117,69,166.8,Current,99.4,Obesity,2024,Recovered,0.6,Moderate,0.7,High,1,High
+P1997,Melissa Bruce,39,Female,35.1,100,70,99.9,Current,99.3,Obesity,2018,Recovered,0.3,Moderate,0.3,Moderate,0.7,High
+P1024,Ian Willis,35,Female,18.8,129,89,122.3,Former,98.9,Cardiovascular Disease,2022,Critical,0.3,Moderate,0.1,Low,0.2,Low
+P1467,Casey Velazquez,30,Male,26.7,104,77,168,Never,99.4,Diabetes,2021,Recovered,0.2,Low,0.5,Moderate,0.1,Low
+P1539,Daniel Smith,54,Male,18.3,119,75,153,Former,98,Diabetes,2022,Recovered,0.6,Moderate,0.8,High,0.4,Moderate
+P1531,Christina Pierce,48,Male,27.8,119,76,133,Current,98.8,Diabetes,2020,Critical,0.4,Moderate,0.8,High,0.4,Moderate
+P1618,Krystal Cox,67,Female,18.2,119,73,143,Former,98.5,Diabetes,2021,Recovered,0.5,Moderate,0.7,High,0.5,Moderate
+P1694,Colleen Wilson,62,Female,25.6,106,74,138,Never,99.2,Diabetes,2020,Recovered,0.3,Moderate,0.6,Moderate,0.4,Moderate
+P1926,Xavier Anderson,39,Female,34.5,104,65,127.1,Current,98.5,Obesity,2018,Recovered,0.4,Moderate,0.5,Moderate,0.8,High
+P1338,Dr. Brian Luna,22,Female,18.3,133,82,113.2,Former,98.3,Cardiovascular Disease,2018,Under Treatment,0.5,Moderate,0.1,Low,0.2,Low
+P1051,Jennifer Weber,49,Male,18.1,130,89,104.4,Never,99,Cardiovascular Disease,2021,Recovered,0.4,Moderate,0.3,Moderate,0.2,Low
+P1507,Mario Anderson,70,Female,24.2,113,66,177,Current,99.2,Diabetes,2021,Critical,0.5,Moderate,0.7,High,0.5,Moderate
+P1516,Christopher Preston,40,Female,21.8,101,62,175,Current,98.1,Diabetes,2023,Under Treatment,0.3,Moderate,0.5,Moderate,0.5,Moderate
+P1920,Jason Olsen,54,Female,34.3,108,62,99.9,Never,98.6,Obesity,2022,Recovered,0.3,Moderate,0.4,Moderate,0.8,High
+P1781,Alejandra Tyler,69,Female,35.8,100,68,159.8,Former,97.9,Obesity,2023,Critical,0.6,Moderate,0.7,High,1,High
+P1264,Heather Nelson,42,Female,21.2,125,90,89.2,Former,96.9,Cardiovascular Disease,2022,Recovered,0.3,Moderate,0.1,Low,0.4,Moderate
+P1817,Terry King,79,Male,39.5,114,64,96.2,Current,98.7,Obesity,2023,Recovered,0.6,Moderate,0.6,Moderate,0.8,High
+P1710,Elizabeth Stevens,70,Male,31.3,110,72,106.3,Former,99,Obesity,2020,Recovered,0.6,Moderate,0.6,Moderate,0.8,High
+P1682,Brian Olsen,74,Male,24.7,115,60,169,Former,98.8,Diabetes,2021,Recovered,0.6,Moderate,0.8,High,0.4,Moderate
+P1832,Mr. Jimmy Myers,53,Male,36.7,104,77,115.2,Never,97.2,Obesity,2018,Recovered,0.4,Moderate,0.5,Moderate,0.7,High
+P1518,Heidi Hines,24,Male,27.7,102,65,133,Current,98.4,Diabetes,2022,Recovered,0.4,Moderate,0.6,Moderate,0.2,Low
+P1447,Sharon Reeves,78,Male,27.4,104,78,143,Current,97,Diabetes,2022,Recovered,0.6,Moderate,0.8,High,0.4,Moderate
+P1018,Maria Jordan,84,Male,22.5,136,92,94.8,Former,99.6,Cardiovascular Disease,2018,Under Treatment,0.8,High,0.4,Moderate,0.3,Moderate
+P1715,Lindsey Hunter,27,Female,32.2,108,61,108.1,Never,97.8,Obesity,2023,Recovered,0.1,Low,0.2,Low,0.6,Moderate
+P1483,Erin Reed,19,Female,18.7,108,63,142,Current,99.5,Diabetes,2022,Critical,0.3,Moderate,0.5,Moderate,0.3,Moderate
+P1568,Steven Armstrong,25,Female,18.9,119,79,150,Former,99.3,Diabetes,2024,Recovered,0.3,Moderate,0.5,Moderate,0.3,Moderate
+P1433,Warren Fitzpatrick,39,Male,21.2,112,71,158,Former,98,Diabetes,2020,Recovered,0.4,Moderate,0.6,Moderate,0.2,Low
+P1367,Kelly Hunter,82,Female,23.5,109,75,137,Never,97.8,Diabetes,2021,Recovered,0.3,Moderate,0.6,Moderate,0.4,Moderate
+P1083,Mark Burns,23,Female,29.1,128,98,116.3,Current,98.8,Cardiovascular Disease,2018,Recovered,0.3,Moderate,0.1,Low,0.2,Low
+P1061,Miranda Norman,63,Female,20.9,142,86,144.6,Current,98,Cardiovascular Disease,2021,Recovered,0.8,High,0.5,Moderate,0.5,Moderate
+P1638,Christopher Andrews,23,Male,28.7,111,64,179,Former,98.7,Diabetes,2024,Under Treatment,0.4,Moderate,0.6,Moderate,0.2,Low
+P1272,Travis Johnson,71,Male,21.7,140,99,137.5,Former,98.3,Cardiovascular Disease,2022,Critical,0.9,High,0.6,Moderate,0.4,Moderate
+P1285,Dr. Francisco May DVM,71,Male,18,140,81,121.7,Current,97.4,Cardiovascular Disease,2022,Critical,0.8,High,0.4,Moderate,0.3,Moderate
+P1360,Laura Carlson,68,Male,26.9,117,67,151,Former,97,Diabetes,2024,Recovered,0.6,Moderate,0.8,High,0.4,Moderate
+P1354,Aimee Foster,19,Female,23,110,73,150,Never,98.8,Diabetes,2018,Under Treatment,0.1,Low,0.4,Moderate,0.2,Low
+P1456,Connie Kim,22,Male,21.4,103,61,177,Former,98.2,Diabetes,2020,Recovered,0.4,Moderate,0.6,Moderate,0.2,Low
+P1278,Tina Knox,45,Male,21.5,146,92,166.8,Never,98.2,Cardiovascular Disease,2019,Recovered,0.5,Moderate,0.5,Moderate,0.3,Moderate
+P1012,Patricia Anderson,67,Male,26.2,139,82,132.2,Never,99.1,Cardiovascular Disease,2018,Under Treatment,0.7,High,0.5,Moderate,0.3,Moderate
+P1182,Laura Black,35,Female,25.2,152,91,124.3,Current,99.4,Cardiovascular Disease,2019,Under Treatment,0.5,Moderate,0.1,Low,0.2,Low
+P1368,Christina Riddle,73,Male,23.3,105,65,179,Never,98.4,Diabetes,2024,Recovered,0.4,Moderate,0.7,High,0.3,Moderate
+P1881,Michael Cook,20,Female,32.6,105,77,77.8,Never,98.4,Obesity,2023,Recovered,0.1,Low,0.2,Low,0.6,Moderate
+P1615,Gabriel Simpson,26,Female,25.7,109,63,176,Never,99,Diabetes,2019,Recovered,0.1,Low,0.4,Moderate,0.2,Low
+P1223,Mr. Timothy Clark DDS,52,Female,19,121,88,113.6,Never,97.7,Cardiovascular Disease,2020,Under Treatment,0.3,Moderate,0.2,Low,0.3,Moderate
+P1572,Jessica Lewis,65,Male,28.3,105,73,127,Former,98.8,Diabetes,2023,Recovered,0.6,Moderate,0.8,High,0.4,Moderate
+P1970,Shannon Collins,50,Female,34.8,119,70,113.5,Current,99,Obesity,2019,Critical,0.5,Moderate,0.5,Moderate,0.9,High
+P1653,Michael Scott DVM,26,Male,18.6,101,62,174,Current,99.1,Diabetes,2024,Recovered,0.4,Moderate,0.6,Moderate,0.2,Low
+P1545,Bryan Lee,34,Male,28.6,112,61,133,Current,97.2,Diabetes,2023,Recovered,0.4,Moderate,0.6,Moderate,0.2,Low
+P1582,Paul Young,83,Male,24.1,115,70,134,Current,98.1,Diabetes,2024,Recovered,0.6,Moderate,0.8,High,0.4,Moderate
+P1633,Erica Rowe,54,Female,25.7,118,68,168,Former,98,Diabetes,2019,Recovered,0.5,Moderate,0.7,High,0.5,Moderate
+P1176,Rachel Carter,35,Female,19,141,89,89.9,Current,98.7,Cardiovascular Disease,2024,Recovered,0.5,Moderate,0.1,Low,0.2,Low
+P1665,Stacy Waters,58,Female,29.2,107,61,164,Former,98.9,Diabetes,2020,Under Treatment,0.5,Moderate,0.7,High,0.5,Moderate
+P1673,Juan Dunn,64,Female,19.8,108,68,145,Current,99.6,Diabetes,2019,Under Treatment,0.5,Moderate,0.7,High,0.5,Moderate
+P1585,Brandon Martinez,20,Male,26.6,115,62,129,Former,98.3,Diabetes,2019,Critical,0.4,Moderate,0.6,Moderate,0.2,Low
+P1873,Kelly Gordon,37,Male,37.9,110,70,78.6,Never,98.3,Obesity,2019,Under Treatment,0.2,Low,0.3,Moderate,0.5,Moderate
+P1393,Donald Burns,26,Female,18.4,109,73,130,Former,99.4,Diabetes,2018,Under Treatment,0.3,Moderate,0.5,Moderate,0.3,Moderate
+P1163,James Brown,65,Female,24.7,150,97,96,Current,98.8,Cardiovascular Disease,2018,Recovered,0.7,High,0.3,Moderate,0.4,Moderate
+P1248,Jennifer Potts,71,Male,28.9,127,88,36.8,Current,99.5,Cardiovascular Disease,2018,Under Treatment,0.6,Moderate,0.4,Moderate,0.3,Moderate
+P1634,Lisa Miller,62,Female,26.9,109,69,132,Never,98.8,Diabetes,2020,Recovered,0.3,Moderate,0.6,Moderate,0.4,Moderate
+P1885,Walter Smith,34,Female,35.7,104,72,137.2,Current,97.8,Obesity,2023,Recovered,0.4,Moderate,0.5,Moderate,0.8,High
+P1669,Kirsten Garner,20,Male,28.3,112,61,146,Never,97.7,Diabetes,2024,Recovered,0.2,Low,0.5,Moderate,0.1,Low
+P1375,Jackie Arias,32,Female,19.9,114,78,145,Never,97.5,Diabetes,2022,Recovered,0.1,Low,0.4,Moderate,0.2,Low
+P1412,Michelle Gross,56,Male,25.7,101,60,144,Former,99.1,Diabetes,2019,Recovered,0.6,Moderate,0.8,High,0.4,Moderate
+P1074,Shelby Reese,62,Female,20.2,156,87,152.4,Current,99.4,Cardiovascular Disease,2024,Critical,0.8,High,0.5,Moderate,0.5,Moderate
+P1113,Patrick Shelton,84,Female,21,136,98,157.4,Former,99.9,Cardiovascular Disease,2019,Recovered,0.8,High,0.5,Moderate,0.5,Moderate
+P1598,Wesley Kramer,61,Male,19.9,108,69,127,Current,99.2,Diabetes,2020,Recovered,0.6,Moderate,0.8,High,0.4,Moderate
+P1961,Larry Riley,63,Female,37.5,101,72,135.6,Current,99.4,Obesity,2019,Recovered,0.6,Moderate,0.7,High,1,High
+P1390,Robin Smith,35,Female,24,119,69,178,Current,98.2,Diabetes,2018,Recovered,0.3,Moderate,0.5,Moderate,0.3,Moderate
+P1104,Eric Williams,65,Female,21.2,154,94,76.6,Former,97.8,Cardiovascular Disease,2022,Recovered,0.7,High,0.3,Moderate,0.4,Moderate
+P1114,Paul Gordon,75,Female,25,134,86,99.7,Current,99.2,Cardiovascular Disease,2021,Recovered,0.7,High,0.3,Moderate,0.4,Moderate
+P1417,Jason Martin,78,Female,22.9,116,68,149,Former,98.9,Diabetes,2019,Recovered,0.5,Moderate,0.7,High,0.5,Moderate
+P1525,Taylor Ramirez,65,Male,29.5,105,76,165,Never,98.7,Diabetes,2024,Recovered,0.4,Moderate,0.7,High,0.3,Moderate
+P1457,Craig Wallace,61,Male,25.6,104,63,134,Former,98.9,Diabetes,2018,Under Treatment,0.6,Moderate,0.8,High,0.4,Moderate
+P1409,Shawn Terry,66,Male,19.4,108,77,131,Former,98.8,Diabetes,2021,Under Treatment,0.6,Moderate,0.8,High,0.4,Moderate
+P1092,Toni Simpson,82,Female,26.4,140,99,108,Never,99.5,Cardiovascular Disease,2022,Recovered,0.5,Moderate,0.2,Low,0.3,Moderate
+P1930,Joseph Meadows,39,Female,38.3,116,62,111.3,Never,99.5,Obesity,2021,Recovered,0.1,Low,0.2,Low,0.6,Moderate
+P1089,Sarah Stanley,59,Male,22.1,144,82,83.5,Current,99,Cardiovascular Disease,2018,Recovered,0.8,High,0.4,Moderate,0.3,Moderate
+P1336,Mrs. Rebecca White DDS,31,Female,26,159,81,92.1,Current,99.2,Cardiovascular Disease,2023,Under Treatment,0.5,Moderate,0.1,Low,0.2,Low
+P1988,Jennifer Brown,63,Male,33.4,119,74,77.9,Never,99,Obesity,2023,Recovered,0.4,Moderate,0.5,Moderate,0.7,High
+P1921,Anne Gardner,50,Male,33.8,119,78,134.4,Never,98.3,Obesity,2021,Recovered,0.5,Moderate,0.7,High,0.8,High
+P1933,Susan Edwards,54,Male,34.2,100,63,57.4,Current,99.1,Obesity,2020,Under Treatment,0.6,Moderate,0.6,Moderate,0.8,High
+P1605,Carrie Rice,39,Female,27.7,119,74,165,Current,97.6,Diabetes,2024,Recovered,0.3,Moderate,0.5,Moderate,0.3,Moderate
+P1593,Thomas Shaw,76,Female,23.4,101,65,136,Current,99.3,Diabetes,2024,Recovered,0.5,Moderate,0.7,High,0.5,Moderate
+P1611,Anna Miller,44,Male,20.8,102,70,156,Never,97.8,Diabetes,2021,Recovered,0.2,Low,0.5,Moderate,0.3,Moderate
+P1094,Tammy Tran,49,Female,19.4,139,87,44.9,Former,98.8,Cardiovascular Disease,2019,Critical,0.5,Moderate,0.3,Moderate,0.4,Moderate
+P1011,Melinda Ward,28,Male,25.1,147,89,101,Former,98,Cardiovascular Disease,2019,Under Treatment,0.6,Moderate,0.2,Low,0.1,Low
+P1396,Walter Reeves,68,Female,28,113,60,156,Never,99,Diabetes,2024,Under Treatment,0.3,Moderate,0.6,Moderate,0.4,Moderate
+P1533,Cindy Smith,28,Female,28.7,100,63,130,Former,98.6,Diabetes,2024,Recovered,0.3,Moderate,0.5,Moderate,0.3,Moderate
+P1043,Amy Acosta,20,Female,21.8,133,81,97.1,Never,97.5,Cardiovascular Disease,2023,Recovered,0.3,Moderate,0,Low,0.1,Low
+P1042,Ernest Jimenez,75,Female,27.4,135,83,148.3,Current,98.9,Cardiovascular Disease,2020,Critical,0.8,High,0.5,Moderate,0.5,Moderate
+P1329,Terry Taylor,48,Male,28,125,86,126.6,Former,98.2,Cardiovascular Disease,2018,Critical,0.5,Moderate,0.6,Moderate,0.4,Moderate
+P1167,Kristin Evans,26,Female,18.1,121,84,86.9,Former,99.2,Cardiovascular Disease,2019,Recovered,0.3,Moderate,0.1,Low,0.2,Low
+P1497,Michael Fowler,52,Female,18.4,114,67,128,Former,98.6,Diabetes,2024,Under Treatment,0.5,Moderate,0.7,High,0.5,Moderate
+P1876,James David,45,Female,38.3,105,73,101.8,Current,98.9,Obesity,2023,Recovered,0.3,Moderate,0.5,Moderate,0.9,High
+P1597,Monica Acosta,63,Female,26.8,118,75,142,Current,97.9,Diabetes,2022,Recovered,0.5,Moderate,0.7,High,0.5,Moderate
+P1756,Troy Harding MD,64,Female,31.8,110,67,122.4,Never,98.2,Obesity,2023,Under Treatment,0.3,Moderate,0.4,Moderate,0.8,High
+P1100,Michelle Evans,43,Female,21.2,127,90,96.6,Never,98.3,Cardiovascular Disease,2019,Recovered,0.1,Low,0,Low,0.3,Moderate
+P1426,Laura Hill,72,Male,23.8,115,66,142,Never,99.2,Diabetes,2019,Critical,0.4,Moderate,0.7,High,0.3,Moderate
+P1178,Brandy Hodge,62,Female,20.9,128,95,158.4,Former,99.8,Cardiovascular Disease,2023,Recovered,0.6,Moderate,0.5,Moderate,0.5,Moderate
+P1444,Cindy Garrett,32,Male,29.1,114,78,160,Former,98,Diabetes,2018,Recovered,0.4,Moderate,0.6,Moderate,0.2,Low
+P1416,Dawn Romero,82,Female,19.3,119,69,173,Former,99.4,Diabetes,2021,Critical,0.5,Moderate,0.7,High,0.5,Moderate
+P1870,Derek Davis,42,Female,36.5,108,68,105.4,Current,97.1,Obesity,2019,Critical,0.3,Moderate,0.3,Moderate,0.9,High
+P1882,Trevor Miller,84,Female,39.5,108,73,101.1,Never,97.8,Obesity,2023,Recovered,0.3,Moderate,0.4,Moderate,0.8,High
+P1680,Pamela Garcia,26,Male,20.8,101,63,175,Never,97.9,Diabetes,2024,Recovered,0.2,Low,0.5,Moderate,0.1,Low
+P1177,Tammy Lowe,23,Male,23.8,143,87,94.3,Former,97.7,Cardiovascular Disease,2023,Under Treatment,0.6,Moderate,0.2,Low,0.1,Low
+P1395,Michael Huber,81,Male,23.9,103,77,137,Former,97.5,Diabetes,2020,Recovered,0.6,Moderate,0.8,High,0.4,Moderate
+P1911,Tracy Bates,72,Female,36.3,118,64,111.3,Former,98.9,Obesity,2021,Critical,0.5,Moderate,0.5,Moderate,0.9,High
+P1793,Richard Mccormick,22,Female,33.9,112,60,97.5,Never,98.5,Obesity,2022,Critical,0.1,Low,0.2,Low,0.6,Moderate
+P1960,Cheryl Cooper,47,Male,36.4,115,67,75.7,Former,98.9,Obesity,2018,Recovered,0.4,Moderate,0.6,Moderate,0.8,High
+P1684,Mary Singh,51,Male,25.5,110,77,177,Never,99.1,Diabetes,2022,Recovered,0.4,Moderate,0.7,High,0.3,Moderate
+P1383,Daniel Elliott,22,Male,29.1,105,64,131,Current,98.8,Diabetes,2021,Recovered,0.4,Moderate,0.6,Moderate,0.2,Low
+P1956,Aaron Stephens,35,Male,36.4,103,70,122.5,Never,99.1,Obesity,2021,Critical,0.2,Low,0.3,Moderate,0.5,Moderate
+P1751,Sandra Hernandez,58,Male,37.6,107,74,96.7,Former,98.6,Obesity,2021,Recovered,0.6,Moderate,0.6,Moderate,0.8,High
+P1257,Kiara Park,51,Female,23.2,146,81,140.5,Current,97.8,Cardiovascular Disease,2022,Recovered,0.8,High,0.5,Moderate,0.5,Moderate
+P1538,Maria Kennedy,46,Female,18.3,114,67,148,Current,99.3,Diabetes,2024,Recovered,0.3,Moderate,0.7,High,0.5,Moderate
+P1335,Charles Cunningham,36,Male,28.2,125,100,152.8,Former,98.2,Cardiovascular Disease,2021,Recovered,0.5,Moderate,0.4,Moderate,0.2,Low
+P1015,Laurie Rogers,58,Male,22.6,130,91,66.3,Current,97.9,Cardiovascular Disease,2023,Recovered,0.8,High,0.4,Moderate,0.3,Moderate
+P1324,John Reed,75,Male,27.7,158,83,120.9,Former,98.5,Cardiovascular Disease,2022,Recovered,0.8,High,0.4,Moderate,0.3,Moderate
+P1758,Aaron Burke,75,Male,33.2,107,70,121.9,Never,98,Obesity,2021,Critical,0.4,Moderate,0.5,Moderate,0.7,High
+P1222,Christopher Smith,56,Male,18.2,131,91,90.1,Current,98.3,Cardiovascular Disease,2023,Critical,0.8,High,0.4,Moderate,0.3,Moderate
+P1179,Kenneth Powell,29,Female,29,153,94,120.6,Former,98.8,Cardiovascular Disease,2024,Under Treatment,0.5,Moderate,0.1,Low,0.2,Low
+P1983,Stephen Walker,65,Male,31.5,105,66,142,Former,98.8,Obesity,2020,Recovered,0.7,High,0.8,High,0.9,High
+P1022,Anna Hull,80,Female,21.3,149,89,54.6,Current,98,Cardiovascular Disease,2024,Recovered,0.7,High,0.3,Moderate,0.4,Moderate
+P1356,Veronica Marshall,35,Male,28.3,105,74,163,Current,98.3,Diabetes,2021,Under Treatment,0.4,Moderate,0.6,Moderate,0.2,Low
+P1666,Kathryn Webb,54,Female,28.1,119,62,144,Never,99.4,Diabetes,2022,Recovered,0.3,Moderate,0.6,Moderate,0.4,Moderate
+P1861,Lauren Hayes,81,Female,34.2,114,66,85.9,Former,98.9,Obesity,2019,Critical,0.5,Moderate,0.5,Moderate,0.9,High
+P1340,Richard Alvarez,37,Female,24.1,121,100,150.7,Current,100.1,Cardiovascular Disease,2021,Under Treatment,0.4,Moderate,0.3,Moderate,0.3,Moderate
+P1431,Cynthia Day,58,Female,29.1,113,63,142,Former,99.4,Diabetes,2019,Recovered,0.5,Moderate,0.7,High,0.5,Moderate
+P1551,Vincent Johnston,61,Male,19.7,116,78,130,Former,99.4,Diabetes,2023,Critical,0.6,Moderate,0.8,High,0.4,Moderate
+P1833,Casey Palmer,76,Male,32.7,111,77,105.1,Never,97.6,Obesity,2020,Critical,0.4,Moderate,0.5,Moderate,0.7,High
+P1203,Clifford Jennings,52,Female,24.3,125,85,161.7,Never,99.1,Cardiovascular Disease,2018,Recovered,0.4,Moderate,0.4,Moderate,0.4,Moderate
+P1630,Christine Sanders,61,Male,24.3,107,78,177,Never,98.6,Diabetes,2024,Recovered,0.4,Moderate,0.7,High,0.3,Moderate
+P1093,James Jimenez,83,Male,18.8,123,96,83.7,Former,98.2,Cardiovascular Disease,2020,Recovered,0.6,Moderate,0.4,Moderate,0.3,Moderate
+P1558,Matthew Townsend MD,73,Male,21.8,114,79,162,Never,98.7,Diabetes,2021,Recovered,0.4,Moderate,0.7,High,0.3,Moderate
+P1068,Wanda Taylor,24,Female,23.3,156,95,156.4,Former,99.3,Cardiovascular Disease,2019,Recovered,0.6,Moderate,0.3,Moderate,0.3,Moderate
+P1622,Stephanie Dennis,36,Female,19.4,109,74,147,Former,99,Diabetes,2024,Recovered,0.3,Moderate,0.5,Moderate,0.3,Moderate
+P1284,Summer Torres,39,Male,21.4,146,98,79,Current,98,Cardiovascular Disease,2019,Critical,0.6,Moderate,0.2,Low,0.1,Low
+P1844,Oscar Simmons,80,Male,37.6,119,63,162.4,Former,99.1,Obesity,2022,Recovered,0.7,High,0.8,High,0.9,High
+P1434,Wendy Hodge,37,Female,22.4,114,62,144,Current,98.2,Diabetes,2019,Recovered,0.3,Moderate,0.5,Moderate,0.3,Moderate
+P1153,Kathy Neal,71,Male,20.5,159,93,127,Current,98.8,Cardiovascular Disease,2022,Under Treatment,0.9,High,0.6,Moderate,0.4,Moderate
+P1075,Jason Randall,56,Male,25.6,155,83,89.7,Current,98.4,Cardiovascular Disease,2023,Recovered,0.8,High,0.4,Moderate,0.3,Moderate
+P1730,Troy Johnson,33,Male,32.4,102,62,108.8,Current,98.4,Obesity,2024,Under Treatment,0.4,Moderate,0.4,Moderate,0.6,Moderate
+P1446,Crystal Sutton,70,Male,23.6,108,73,177,Former,99.1,Diabetes,2024,Recovered,0.6,Moderate,0.8,High,0.4,Moderate
+P1188,Luis Medina,58,Male,27.1,156,83,118.3,Current,97.9,Cardiovascular Disease,2018,Recovered,0.8,High,0.4,Moderate,0.3,Moderate
+P1271,Joseph Grimes,39,Male,20.8,125,81,146.3,Former,100,Cardiovascular Disease,2021,Recovered,0.5,Moderate,0.4,Moderate,0.2,Low
+P1236,Sarah Long,43,Female,29.3,140,99,132,Current,97.3,Cardiovascular Disease,2022,Under Treatment,0.6,Moderate,0.3,Moderate,0.5,Moderate
+P1487,Alejandro Smith,46,Male,27,108,72,130,Current,98.2,Diabetes,2018,Recovered,0.4,Moderate,0.8,High,0.4,Moderate
+P1117,Cynthia Tapia,84,Male,26.7,123,88,144.4,Never,98.9,Cardiovascular Disease,2019,Under Treatment,0.5,Moderate,0.5,Moderate,0.3,Moderate
+P1943,Paige Trujillo,63,Female,39.6,101,69,117.8,Never,99,Obesity,2019,Recovered,0.3,Moderate,0.4,Moderate,0.8,High
+P1512,Chelsea Davis,42,Female,20.9,108,73,162,Former,98.5,Diabetes,2018,Recovered,0.3,Moderate,0.5,Moderate,0.5,Moderate
+P1825,Austin Lane,67,Female,35.7,113,76,146.7,Never,98.6,Obesity,2024,Recovered,0.4,Moderate,0.6,Moderate,0.9,High
+P1591,Victor Harris,40,Male,21.4,119,70,138,Never,98.9,Diabetes,2019,Critical,0.2,Low,0.5,Moderate,0.3,Moderate
+P1126,Rachael Warren,38,Female,20.2,153,88,109.1,Former,98.4,Cardiovascular Disease,2023,Critical,0.5,Moderate,0.1,Low,0.2,Low
+P1116,Craig Taylor,56,Male,24.2,130,92,96.7,Current,99.6,Cardiovascular Disease,2023,Recovered,0.8,High,0.4,Moderate,0.3,Moderate
+P1473,Nicholas Rodriguez,41,Male,25.4,115,68,141,Never,99.2,Diabetes,2018,Recovered,0.2,Low,0.5,Moderate,0.3,Moderate
+P1693,Kevin Molina,45,Male,18.2,109,79,164,Never,99.2,Diabetes,2022,Recovered,0.2,Low,0.7,High,0.3,Moderate
+P1057,Benjamin Adkins,79,Female,28.6,134,98,172.8,Former,97.9,Cardiovascular Disease,2022,Recovered,0.8,High,0.5,Moderate,0.5,Moderate
+P1863,Katherine Cunningham,83,Female,34.2,103,65,64,Current,98.5,Obesity,2018,Recovered,0.5,Moderate,0.5,Moderate,0.9,High
+P1912,Lucas Jones,39,Male,33.9,108,79,109.2,Never,98.4,Obesity,2022,Critical,0.2,Low,0.3,Moderate,0.5,Moderate
+P1369,Regina Pierce,47,Male,21.7,117,63,129,Never,97.9,Diabetes,2024,Critical,0.2,Low,0.7,High,0.3,Moderate
+P1268,James Baker,64,Male,18.4,136,92,113.1,Current,98.9,Cardiovascular Disease,2024,Recovered,0.8,High,0.4,Moderate,0.3,Moderate
+P1046,Lynn Snyder,64,Male,28.6,153,99,107.2,Current,98.2,Cardiovascular Disease,2022,Recovered,0.8,High,0.4,Moderate,0.3,Moderate
+P1349,Louis Caldwell,56,Female,27.1,129,85,77.5,Former,99.1,Cardiovascular Disease,2023,Under Treatment,0.5,Moderate,0.3,Moderate,0.4,Moderate
+P1195,Anthony Davis,21,Female,18.2,158,93,115.8,Never,97.9,Cardiovascular Disease,2022,Under Treatment,0.3,Moderate,0,Low,0.1,Low
+P1999,Tonya Salazar,83,Male,35.1,115,66,91.1,Never,99.8,Obesity,2024,Recovered,0.4,Moderate,0.5,Moderate,0.7,High
+P1834,Michelle Howard,70,Male,37.3,118,77,55.3,Never,98,Obesity,2020,Recovered,0.4,Moderate,0.5,Moderate,0.7,High
+P1736,Kari Thomas,47,Female,36.3,116,62,139.9,Former,98.8,Obesity,2021,Recovered,0.4,Moderate,0.7,High,1,High
+P1263,Steven Bell,68,Male,23.2,122,92,134,Never,99.2,Cardiovascular Disease,2019,Recovered,0.5,Moderate,0.5,Moderate,0.3,Moderate
+P1443,Melissa Smith,22,Female,26.5,106,67,157,Current,98.2,Diabetes,2020,Recovered,0.3,Moderate,0.5,Moderate,0.3,Moderate
+P1675,William Brady,68,Female,26.8,114,69,138,Current,99.2,Diabetes,2022,Recovered,0.5,Moderate,0.7,High,0.5,Moderate
+P1304,Jose Hall,70,Male,20.3,156,85,136.9,Current,97.7,Cardiovascular Disease,2023,Under Treatment,0.9,High,0.6,Moderate,0.4,Moderate
+P1341,Brian Burnett,81,Male,26.7,134,87,115.6,Never,99.6,Cardiovascular Disease,2018,Recovered,0.6,Moderate,0.3,Moderate,0.2,Low
+P1966,Tina Larson,56,Male,32.6,116,60,132.6,Former,98.6,Obesity,2022,Recovered,0.7,High,0.8,High,0.9,High
+P1149,Melissa Cummings,53,Male,24.4,144,100,102.6,Current,98.2,Cardiovascular Disease,2023,Recovered,0.8,High,0.4,Moderate,0.3,Moderate
+P1124,Mrs. Traci Blackwell,83,Male,21.2,148,100,142.8,Never,98.4,Cardiovascular Disease,2021,Under Treatment,0.7,High,0.5,Moderate,0.3,Moderate
+P1786,Adrian Townsend,43,Male,31.5,110,67,118,Former,99.2,Obesity,2022,Under Treatment,0.4,Moderate,0.4,Moderate,0.8,High
+P1050,Tammy Williams,41,Male,27,146,95,114.9,Current,98.2,Cardiovascular Disease,2024,Recovered,0.6,Moderate,0.2,Low,0.3,Moderate
+P1353,Matthew Garrett,36,Male,26.5,110,77,148,Never,98.1,Diabetes,2018,Recovered,0.2,Low,0.5,Moderate,0.1,Low
+P1927,Renee Quinn,31,Male,37.7,107,75,117.2,Former,98.4,Obesity,2023,Critical,0.4,Moderate,0.4,Moderate,0.6,Moderate
+P1142,Bethany Gibson,18,Female,19,152,82,89.2,Former,97.8,Cardiovascular Disease,2023,Recovered,0.5,Moderate,0.1,Low,0.2,Low
+P1470,Meagan Guzman,24,Female,20.2,112,74,147,Former,99.9,Diabetes,2023,Recovered,0.3,Moderate,0.5,Moderate,0.3,Moderate
+P1399,Tyler Hill,78,Female,23.8,101,62,133,Never,98.2,Diabetes,2021,Recovered,0.3,Moderate,0.6,Moderate,0.4,Moderate
+P1625,Daniel Huynh,56,Male,25.8,113,75,172,Never,99.2,Diabetes,2022,Recovered,0.4,Moderate,0.7,High,0.3,Moderate
+P1320,Laura Garcia,19,Male,20.6,158,95,163.1,Never,98.7,Cardiovascular Disease,2021,Recovered,0.5,Moderate,0.3,Moderate,0.1,Low
+P1019,Joanne Peterson,46,Female,28.4,149,87,143.3,Current,97.9,Cardiovascular Disease,2019,Critical,0.6,Moderate,0.5,Moderate,0.5,Moderate
+P1809,Amy Evans,43,Male,32.9,116,78,158,Never,98.6,Obesity,2019,Under Treatment,0.3,Moderate,0.5,Moderate,0.8,High
+P1790,Natasha Hunter,23,Male,39.2,114,77,79.4,Never,99.1,Obesity,2022,Recovered,0.2,Low,0.3,Moderate,0.5,Moderate
+P1808,Stephen Mueller,35,Male,39,113,63,111.8,Never,98.5,Obesity,2024,Critical,0.2,Low,0.3,Moderate,0.5,Moderate
+P1407,Molly Cunningham,39,Male,18.1,106,69,174,Current,99.4,Diabetes,2021,Recovered,0.4,Moderate,0.6,Moderate,0.2,Low
+P1537,Dawn Pruitt,73,Male,22.3,119,76,134,Never,99.3,Diabetes,2018,Recovered,0.4,Moderate,0.7,High,0.3,Moderate
+P1620,Judy Miller,66,Male,25.9,104,71,143,Never,99.2,Diabetes,2023,Recovered,0.4,Moderate,0.7,High,0.3,Moderate
+P1038,Kimberly Wilson,42,Male,21.5,156,82,141,Former,98.3,Cardiovascular Disease,2023,Under Treatment,0.7,High,0.4,Moderate,0.4,Moderate
+P1175,James Contreras,37,Female,18.8,157,98,100.1,Never,97.8,Cardiovascular Disease,2022,Recovered,0.3,Moderate,0,Low,0.1,Low
+P1245,Nicole Sweeney,22,Female,18.6,140,82,136.7,Never,98.2,Cardiovascular Disease,2024,Recovered,0.4,Moderate,0.2,Low,0.2,Low
+P1828,Melissa Savage,77,Female,37.7,104,65,125.1,Former,98.7,Obesity,2019,Under Treatment,0.5,Moderate,0.5,Moderate,0.9,High
+P1667,Richard Graves,43,Male,28.9,107,72,143,Former,99,Diabetes,2019,Under Treatment,0.4,Moderate,0.6,Moderate,0.4,Moderate
+P1754,Victoria Hernandez,71,Male,34.1,105,67,73,Current,97.1,Obesity,2023,Under Treatment,0.6,Moderate,0.6,Moderate,0.8,High
+P1858,Brandy Griffin,64,Female,34.1,116,62,141.5,Never,98.6,Obesity,2022,Recovered,0.4,Moderate,0.6,Moderate,0.9,High
+P1154,Kevin Higgins,82,Male,26.7,147,82,138.7,Never,98.7,Cardiovascular Disease,2021,Recovered,0.7,High,0.5,Moderate,0.3,Moderate
+P1287,Steven Buckley,42,Female,19.2,137,91,85.7,Never,98.4,Cardiovascular Disease,2019,Recovered,0.3,Moderate,0,Low,0.3,Moderate
+P1602,Mr. Gary Norman,63,Male,20.4,104,69,127,Former,99.5,Diabetes,2021,Recovered,0.6,Moderate,0.8,High,0.4,Moderate
+P1569,Brandon Aguilar,58,Male,26.4,102,65,150,Current,98.9,Diabetes,2024,Critical,0.6,Moderate,0.8,High,0.4,Moderate
+P1743,Michelle Brown,27,Female,39.7,103,65,104.3,Never,99.5,Obesity,2019,Recovered,0.1,Low,0.2,Low,0.6,Moderate
+P1017,Christina Lawson,36,Male,19.2,144,98,89.4,Never,98.4,Cardiovascular Disease,2019,Recovered,0.4,Moderate,0.1,Low,0,Low
+P1127,Alexander Houston,84,Male,27.1,137,87,92,Never,99.3,Cardiovascular Disease,2020,Under Treatment,0.6,Moderate,0.3,Moderate,0.2,Low
+P1322,Krystal Rice,47,Female,22,157,88,161.2,Never,99.7,Cardiovascular Disease,2019,Recovered,0.4,Moderate,0.4,Moderate,0.4,Moderate
+P1255,Edwin Mcgee,66,Male,28.5,137,98,110,Never,99.5,Cardiovascular Disease,2018,Recovered,0.6,Moderate,0.3,Moderate,0.2,Low
+P1657,Morgan Fletcher,39,Female,19.4,101,72,133,Current,97.8,Diabetes,2022,Under Treatment,0.3,Moderate,0.5,Moderate,0.3,Moderate
+P1964,Jessica Farley,47,Male,39.7,108,68,90.2,Current,98.4,Obesity,2022,Under Treatment,0.4,Moderate,0.6,Moderate,0.8,High
+P1190,Rebecca Espinoza DVM,26,Female,22.9,151,93,90.5,Current,98.4,Cardiovascular Disease,2021,Under Treatment,0.5,Moderate,0.1,Low,0.2,Low
+P1115,Roy Lin,25,Male,21.3,123,81,137,Current,98.9,Cardiovascular Disease,2024,Recovered,0.5,Moderate,0.4,Moderate,0.2,Low
+P1616,Lauren Figueroa,30,Female,21.4,101,61,151,Never,99.1,Diabetes,2019,Recovered,0.1,Low,0.4,Moderate,0.2,Low
+P1606,Kathryn Harmon,44,Female,24.5,108,62,170,Current,98,Diabetes,2018,Under Treatment,0.3,Moderate,0.5,Moderate,0.5,Moderate
+P1180,Sierra Howard,43,Male,28.9,124,95,110.9,Current,98.6,Cardiovascular Disease,2021,Recovered,0.4,Moderate,0.2,Low,0.3,Moderate
+P1301,Margaret Thomas,21,Male,28.6,129,81,112.8,Former,97.2,Cardiovascular Disease,2020,Recovered,0.4,Moderate,0.2,Low,0.1,Low
+P1759,Stacy Mayer,52,Female,39.3,100,75,105.5,Current,99.6,Obesity,2021,Under Treatment,0.5,Moderate,0.5,Moderate,0.9,High
+P1712,Dawn Garcia,23,Male,35.1,100,68,119.9,Former,98.2,Obesity,2021,Recovered,0.4,Moderate,0.4,Moderate,0.6,Moderate
+P1723,Michael White,30,Female,34.3,110,76,127.3,Former,98.6,Obesity,2019,Under Treatment,0.4,Moderate,0.5,Moderate,0.8,High
+P1685,Gary Foster,49,Male,19.3,115,62,172,Former,98.4,Diabetes,2020,Recovered,0.4,Moderate,0.8,High,0.4,Moderate
+P1979,Stephanie Miller,55,Male,34.6,110,71,85.4,Never,99.4,Obesity,2021,Recovered,0.4,Moderate,0.5,Moderate,0.7,High
+P1517,Johnny Gomez,24,Male,25.1,106,61,162,Current,96.6,Diabetes,2018,Recovered,0.4,Moderate,0.6,Moderate,0.2,Low
+P1984,Devin Patton,62,Female,35.3,115,63,139.9,Former,98.6,Obesity,2018,Under Treatment,0.6,Moderate,0.7,High,1,High
+P1045,Ryan Sanders,41,Female,19.8,129,92,132.4,Current,98.5,Cardiovascular Disease,2022,Recovered,0.4,Moderate,0.3,Moderate,0.5,Moderate
+P1909,Deborah Johnson,22,Female,37.8,108,74,75.7,Current,98.3,Obesity,2020,Recovered,0.3,Moderate,0.3,Moderate,0.7,High
+P1157,Mrs. Tina Johnson,62,Male,19.3,142,98,118.8,Former,99.8,Cardiovascular Disease,2020,Under Treatment,0.8,High,0.4,Moderate,0.3,Moderate
+P1851,Jacqueline Thomas,81,Male,36.9,116,68,60.5,Current,98,Obesity,2022,Under Treatment,0.6,Moderate,0.6,Moderate,0.8,High
+P1171,Brian Kirby,73,Female,24.7,137,84,111.2,Current,99.1,Cardiovascular Disease,2021,Critical,0.7,High,0.3,Moderate,0.4,Moderate
+P1016,Jason Ramsey,78,Female,24.8,139,93,157.4,Former,98.8,Cardiovascular Disease,2020,Recovered,0.8,High,0.5,Moderate,0.5,Moderate
+P1511,Meghan Frank,41,Female,28.8,115,78,154,Current,99.5,Diabetes,2018,Recovered,0.3,Moderate,0.5,Moderate,0.5,Moderate
+P1048,David Mcconnell,44,Male,22.2,121,85,89.1,Current,98.1,Cardiovascular Disease,2018,Critical,0.4,Moderate,0.2,Low,0.3,Moderate
+P1971,Cynthia Ward,19,Male,38.4,104,66,129.1,Never,98.1,Obesity,2019,Under Treatment,0.3,Moderate,0.5,Moderate,0.6,Moderate
+P1940,Lori Powell,20,Male,32.4,104,73,71.4,Never,99.4,Obesity,2020,Recovered,0.2,Low,0.3,Moderate,0.5,Moderate
+P1515,Matthew English,27,Male,24.8,110,62,134,Never,98.9,Diabetes,2021,Recovered,0.2,Low,0.5,Moderate,0.1,Low
+P1952,Chris Wilson,29,Female,33.4,109,61,124.9,Former,97.5,Obesity,2022,Under Treatment,0.3,Moderate,0.3,Moderate,0.7,High
+P1480,Matthew Curtis,76,Male,27.5,119,76,164,Current,98.2,Diabetes,2022,Recovered,0.6,Moderate,0.8,High,0.4,Moderate
+P1283,Renee Williams,53,Female,23.9,134,92,104.1,Current,98.9,Cardiovascular Disease,2021,Under Treatment,0.7,High,0.3,Moderate,0.4,Moderate
+P1718,Amy Johnson,51,Male,31.8,109,72,128.6,Former,99.2,Obesity,2024,Recovered,0.7,High,0.8,High,0.9,High
+P1877,Scott Joseph,51,Female,32.6,118,65,120.5,Current,98.1,Obesity,2023,Recovered,0.5,Moderate,0.5,Moderate,0.9,High
+P1225,Jeffrey Trevino,37,Male,21.8,155,91,116.7,Former,96.6,Cardiovascular Disease,2019,Under Treatment,0.6,Moderate,0.2,Low,0.1,Low
+P1026,Kim Edwards,46,Female,27.3,137,97,101.5,Former,99,Cardiovascular Disease,2022,Recovered,0.5,Moderate,0.3,Moderate,0.4,Moderate
+P1954,Joseph Williams,73,Female,35.7,110,62,119.3,Never,97.7,Obesity,2020,Recovered,0.3,Moderate,0.4,Moderate,0.8,High
+P1437,Tyler Taylor,52,Female,18.8,118,71,148,Former,97.2,Diabetes,2019,Recovered,0.5,Moderate,0.7,High,0.5,Moderate
+P1951,Amber Taylor,65,Male,39.9,115,65,121.4,Former,96.6,Obesity,2020,Recovered,0.6,Moderate,0.6,Moderate,0.8,High
+P1364,Patricia Patel,32,Male,26.4,115,67,166,Never,99.2,Diabetes,2024,Under Treatment,0.2,Low,0.5,Moderate,0.1,Low
+P1229,John Jacobs,60,Male,25.3,157,81,105.4,Current,98.7,Cardiovascular Disease,2018,Under Treatment,0.8,High,0.4,Moderate,0.3,Moderate
+P1037,Craig Mueller,80,Female,26.1,144,86,85.3,Current,98.4,Cardiovascular Disease,2019,Under Treatment,0.7,High,0.3,Moderate,0.4,Moderate
+P1965,Rodney Branch,53,Female,34.1,115,64,109.1,Former,99.6,Obesity,2022,Recovered,0.5,Moderate,0.5,Moderate,0.9,High
+P1374,Zachary Cannon,30,Male,20.5,107,65,176,Former,99,Diabetes,2019,Recovered,0.4,Moderate,0.6,Moderate,0.2,Low
+P1469,Christopher Ramirez,83,Male,25.7,104,75,152,Current,99.7,Diabetes,2019,Recovered,0.6,Moderate,0.8,High,0.4,Moderate
+P1967,Brittany Dickson,69,Male,35,109,65,116.5,Never,97.6,Obesity,2019,Critical,0.4,Moderate,0.5,Moderate,0.7,High
+P1850,Kaitlin Kelly,61,Female,39.6,117,63,115.3,Never,98.6,Obesity,2023,Under Treatment,0.3,Moderate,0.4,Moderate,0.8,High
+P1704,Jacob Smith,68,Female,37.9,107,67,129.6,Never,97.5,Obesity,2019,Under Treatment,0.4,Moderate,0.6,Moderate,0.9,High
+P1841,Kathleen Kelley,23,Female,36.6,117,67,99.2,Former,98.4,Obesity,2020,Recovered,0.3,Moderate,0.3,Moderate,0.7,High
+P1194,Morgan Jennings,33,Male,18.1,156,83,120.2,Never,98.4,Cardiovascular Disease,2018,Recovered,0.4,Moderate,0.1,Low,0,Low
+P1854,Heidi Johns,73,Female,38.2,109,68,123.8,Current,99,Obesity,2024,Recovered,0.5,Moderate,0.5,Moderate,0.9,High
+P1864,Juan Hall,31,Female,36.4,101,63,121.1,Current,98.6,Obesity,2021,Recovered,0.3,Moderate,0.3,Moderate,0.7,High
+P1503,Victoria Avila,42,Male,20.9,106,77,132,Current,99,Diabetes,2019,Recovered,0.4,Moderate,0.6,Moderate,0.4,Moderate
+P1969,Shane Larsen,81,Female,36.3,107,78,113.7,Current,99.1,Obesity,2022,Critical,0.5,Moderate,0.5,Moderate,0.9,High
+P1830,Jeffrey Vasquez,77,Male,32.5,117,69,119.1,Current,100.1,Obesity,2019,Recovered,0.6,Moderate,0.6,Moderate,0.8,High
+P1579,Shane Allen,31,Male,20.9,119,74,146,Never,98.4,Diabetes,2022,Recovered,0.2,Low,0.5,Moderate,0.1,Low
+P1968,Daniel Anderson,37,Female,39.6,115,65,57.8,Never,97.9,Obesity,2020,Recovered,0.1,Low,0.2,Low,0.6,Moderate
+P1162,Noah Brown,60,Female,18.3,140,89,114,Never,98.8,Cardiovascular Disease,2022,Critical,0.5,Moderate,0.2,Low,0.3,Moderate
+P1908,Stacy Herman,49,Female,31.5,110,73,165.3,Never,98,Obesity,2021,Recovered,0.2,Low,0.6,Moderate,0.9,High
+P1152,Timothy Allen,54,Male,20,160,86,101,Never,99.6,Cardiovascular Disease,2018,Under Treatment,0.6,Moderate,0.3,Moderate,0.2,Low
+P1801,Kaitlyn Finley,46,Male,31.2,111,77,91.8,Current,98.4,Obesity,2022,Critical,0.4,Moderate,0.6,Moderate,0.8,High
+P1993,Pamela Manning,46,Male,38.2,110,79,119.3,Never,98.2,Obesity,2022,Recovered,0.2,Low,0.5,Moderate,0.7,High
+P1755,Emily Jones,75,Male,40,118,60,117.8,Current,98.3,Obesity,2018,Under Treatment,0.6,Moderate,0.6,Moderate,0.8,High
+P1111,Andrew Cox,20,Female,27,141,81,139.8,Current,99.1,Cardiovascular Disease,2021,Recovered,0.6,Moderate,0.3,Moderate,0.3,Moderate
+P1226,Michael Steele,41,Female,18.7,155,84,78.6,Never,98.5,Cardiovascular Disease,2019,Recovered,0.3,Moderate,0,Low,0.3,Moderate
+P1688,Jacob Brock,48,Male,29.4,100,75,149,Current,98.2,Diabetes,2022,Under Treatment,0.4,Moderate,0.8,High,0.4,Moderate
+P1103,Jordan Kim,83,Female,24.6,151,82,124.8,Former,99.8,Cardiovascular Disease,2018,Under Treatment,0.7,High,0.3,Moderate,0.4,Moderate
+P1421,Anna Middleton,27,Male,26.6,105,65,138,Never,98,Diabetes,2020,Recovered,0.2,Low,0.5,Moderate,0.1,Low
+P1419,Julie Wolfe,43,Male,20,115,77,178,Never,98.6,Diabetes,2018,Recovered,0.2,Low,0.5,Moderate,0.3,Moderate
+P1750,Lynn Crawford,43,Female,33.5,110,71,135.7,Never,99.1,Obesity,2020,Recovered,0.2,Low,0.4,Moderate,0.9,High
+P1586,Stacey Johnson,47,Male,29.3,118,68,161,Former,97.5,Diabetes,2021,Recovered,0.4,Moderate,0.8,High,0.4,Moderate
+P1780,Charles Hardy,66,Male,32.1,100,75,81.4,Current,98.9,Obesity,2019,Recovered,0.6,Moderate,0.6,Moderate,0.8,High
+P1672,Robert Miller,58,Male,23.6,115,62,129,Never,97.9,Diabetes,2018,Recovered,0.4,Moderate,0.7,High,0.3,Moderate
+P1119,Nicole Hernandez,38,Female,21.4,147,89,108.4,Former,99.2,Cardiovascular Disease,2024,Recovered,0.5,Moderate,0.1,Low,0.2,Low
+P1053,Rodney Hernandez,19,Male,19.5,124,85,111.8,Never,97.9,Cardiovascular Disease,2024,Under Treatment,0.2,Low,0.1,Low,0,Low
+P1151,Corey Prince,33,Female,28.3,152,89,111.8,Former,99.1,Cardiovascular Disease,2023,Recovered,0.5,Moderate,0.1,Low,0.2,Low
+P1403,Hunter Mccarthy,73,Female,24.2,105,75,145,Current,99.4,Diabetes,2022,Recovered,0.5,Moderate,0.7,High,0.5,Moderate
+P1945,Abigail Blanchard,57,Male,38.8,108,63,139.8,Former,99.2,Obesity,2021,Recovered,0.7,High,0.8,High,0.9,High
+P1207,Morgan Alexander,36,Male,24.7,159,87,107.9,Former,98.8,Cardiovascular Disease,2018,Under Treatment,0.6,Moderate,0.2,Low,0.1,Low
+P1658,Victoria Jimenez,50,Female,26.6,114,67,175,Current,98.4,Diabetes,2024,Recovered,0.5,Moderate,0.7,High,0.5,Moderate
+P1843,Brandon Banks,69,Female,32.8,116,64,100.2,Former,98.2,Obesity,2022,Recovered,0.5,Moderate,0.5,Moderate,0.9,High
+P1762,Michael Hensley,36,Female,34.8,110,79,114.5,Never,99.6,Obesity,2024,Recovered,0.1,Low,0.2,Low,0.6,Moderate
+P1008,Karen Meadows,57,Male,22.8,159,98,140.7,Current,98.1,Cardiovascular Disease,2018,Under Treatment,0.9,High,0.6,Moderate,0.4,Moderate
+P1807,Lawrence Austin,83,Female,34.5,114,61,125.1,Former,97.9,Obesity,2020,Recovered,0.5,Moderate,0.5,Moderate,0.9,High
+P1036,Jeremy Duffy,50,Male,20.1,154,91,88.7,Former,99.1,Cardiovascular Disease,2018,Under Treatment,0.8,High,0.4,Moderate,0.3,Moderate
+P1452,Brian Stout,30,Male,28.2,110,65,153,Never,98,Diabetes,2023,Critical,0.2,Low,0.5,Moderate,0.1,Low
+P1651,Robert Roberson,69,Male,25.9,109,73,144,Former,97.9,Diabetes,2018,Under Treatment,0.6,Moderate,0.8,High,0.4,Moderate
+P1253,Joseph Gillespie,43,Female,25.7,157,93,141.9,Never,97.6,Cardiovascular Disease,2018,Under Treatment,0.4,Moderate,0.2,Low,0.4,Moderate
+P1303,Tonya Ryan,58,Female,26.1,157,100,106.2,Never,98.3,Cardiovascular Disease,2023,Recovered,0.5,Moderate,0.2,Low,0.3,Moderate
+P1746,Dale Farley,81,Male,36.3,108,74,123.3,Never,98.5,Obesity,2021,Recovered,0.4,Moderate,0.5,Moderate,0.7,High
+P1571,Katie Cook,34,Male,23.1,111,79,140,Current,98.8,Diabetes,2018,Critical,0.4,Moderate,0.6,Moderate,0.2,Low
+P1623,Rachel Eaton MD,35,Male,22,108,70,148,Never,99.3,Diabetes,2023,Recovered,0.2,Low,0.5,Moderate,0.1,Low
+P1732,Erica Brennan,72,Male,35.5,108,66,136.4,Current,99,Obesity,2022,Recovered,0.7,High,0.8,High,0.9,High
+P1891,James Bradshaw,30,Male,34.4,103,67,131.8,Former,98.5,Obesity,2020,Under Treatment,0.5,Moderate,0.6,Moderate,0.7,High
+P1262,Mary Gallegos,26,Male,19.9,132,87,102.1,Former,98.5,Cardiovascular Disease,2020,Recovered,0.6,Moderate,0.2,Low,0.1,Low
+P1610,James Turner,81,Male,18.4,117,61,159,Current,99,Diabetes,2018,Recovered,0.6,Moderate,0.8,High,0.4,Moderate
+P1297,Joseph Cole,84,Male,20.5,134,94,118.3,Former,99.5,Cardiovascular Disease,2021,Recovered,0.8,High,0.4,Moderate,0.3,Moderate
+P1414,Paul Tate,38,Male,25.9,108,74,138,Former,98.7,Diabetes,2021,Recovered,0.4,Moderate,0.6,Moderate,0.2,Low
+P1150,Erica Hernandez,62,Male,27.7,124,87,104.4,Former,98.3,Cardiovascular Disease,2022,Under Treatment,0.6,Moderate,0.4,Moderate,0.3,Moderate
+P1788,Jennifer Cunningham,67,Male,35.7,110,61,136.6,Never,97.9,Obesity,2018,Recovered,0.5,Moderate,0.7,High,0.8,High
+P1640,James Sims,59,Male,26.6,117,68,139,Never,97.6,Diabetes,2020,Recovered,0.4,Moderate,0.7,High,0.3,Moderate
+P1889,Elizabeth Callahan,36,Female,31.3,102,61,87.1,Never,99.1,Obesity,2021,Recovered,0.1,Low,0.2,Low,0.6,Moderate
+P1550,Chase Carlson,47,Female,21.9,106,68,136,Current,99,Diabetes,2018,Under Treatment,0.3,Moderate,0.7,High,0.5,Moderate
+P1886,Ashley Hansen,70,Female,31.7,109,65,106.5,Former,99,Obesity,2024,Under Treatment,0.5,Moderate,0.5,Moderate,0.9,High
+P1488,Amber Watson,21,Male,22.3,108,72,132,Current,98.5,Diabetes,2021,Recovered,0.4,Moderate,0.6,Moderate,0.2,Low
+P1147,William Butler,52,Male,20.6,133,92,96.9,Never,99.6,Cardiovascular Disease,2023,Under Treatment,0.6,Moderate,0.3,Moderate,0.2,Low
+P1146,Ms. Amy Wise,25,Female,18.7,131,90,143.8,Never,98.3,Cardiovascular Disease,2024,Recovered,0.4,Moderate,0.2,Low,0.2,Low
+P1720,Amanda Andrews,28,Female,34.5,119,77,120.6,Never,99.3,Obesity,2021,Critical,0.1,Low,0.2,Low,0.6,Moderate
+P1931,Melissa Walker,65,Male,37.1,107,72,111,Former,98.6,Obesity,2020,Recovered,0.6,Moderate,0.6,Moderate,0.8,High
+P1739,Matthew Walker,44,Male,36.9,116,71,74.1,Never,98.2,Obesity,2019,Under Treatment,0.2,Low,0.3,Moderate,0.7,High
+P1659,Lisa Richards,51,Female,25,104,68,179,Former,99,Diabetes,2024,Recovered,0.5,Moderate,0.7,High,0.5,Moderate
+P1348,John Grant,41,Male,22.3,136,82,117,Current,98.9,Cardiovascular Disease,2022,Recovered,0.6,Moderate,0.2,Low,0.3,Moderate
+P1463,Diane Gutierrez,66,Female,19.1,105,78,176,Current,98.8,Diabetes,2022,Recovered,0.5,Moderate,0.7,High,0.5,Moderate
+P1325,Gregory West,32,Female,26,160,93,135.3,Current,98.7,Cardiovascular Disease,2020,Under Treatment,0.6,Moderate,0.3,Moderate,0.3,Moderate
+P1186,Oscar Bradford,64,Female,21.8,128,89,106,Never,98.6,Cardiovascular Disease,2021,Recovered,0.3,Moderate,0.2,Low,0.3,Moderate
+P1123,Julie Mendez,57,Female,18.9,125,92,191.1,Never,100.3,Cardiovascular Disease,2018,Critical,0.4,Moderate,0.4,Moderate,0.4,Moderate
+P1853,Daniel Frey,18,Female,31.8,112,67,167.7,Former,99.4,Obesity,2021,Recovered,0.4,Moderate,0.5,Moderate,0.8,High
+P1608,Edgar Gordon,59,Female,26.9,102,63,145,Current,99.1,Diabetes,2020,Recovered,0.5,Moderate,0.7,High,0.5,Moderate
+P1143,Taylor Jenkins,62,Male,28.8,146,98,107.3,Never,98.7,Cardiovascular Disease,2022,Recovered,0.6,Moderate,0.3,Moderate,0.2,Low
+P1958,Christian Morales,54,Female,35.7,102,67,134.9,Former,99.3,Obesity,2021,Under Treatment,0.6,Moderate,0.7,High,1,High
+P1197,Emily Mason,40,Male,26.7,151,84,152.6,Former,99,Cardiovascular Disease,2022,Recovered,0.7,High,0.4,Moderate,0.4,Moderate
+P1609,Helen Atkinson,36,Female,28.5,106,73,177,Never,98.6,Diabetes,2024,Under Treatment,0.1,Low,0.4,Moderate,0.2,Low
+P1279,Jimmy Perry,35,Male,19.4,156,94,65.3,Never,98.4,Cardiovascular Disease,2018,Critical,0.4,Moderate,0.1,Low,0,Low
+P1293,David Weaver,46,Male,23.6,141,82,94.4,Former,98.5,Cardiovascular Disease,2024,Critical,0.6,Moderate,0.4,Moderate,0.3,Moderate
+P1400,Crystal Willis,33,Female,18.1,112,70,166,Never,96.4,Diabetes,2022,Recovered,0.1,Low,0.4,Moderate,0.2,Low
+P1122,Dr. Alexis Maxwell,76,Male,26.5,147,94,122.4,Former,98.7,Cardiovascular Disease,2022,Under Treatment,0.8,High,0.4,Moderate,0.3,Moderate
+P1183,Katherine Callahan,56,Female,26.8,126,95,136.7,Current,98.3,Cardiovascular Disease,2019,Under Treatment,0.6,Moderate,0.5,Moderate,0.5,Moderate
+P1202,Patrick Schwartz,28,Female,25.3,150,83,80,Never,99.7,Cardiovascular Disease,2019,Recovered,0.3,Moderate,0,Low,0.1,Low
+P1438,Craig Mckinney,31,Female,18.3,117,71,127,Former,98.6,Diabetes,2024,Under Treatment,0.3,Moderate,0.5,Moderate,0.3,Moderate
+P1246,Matthew Morales,54,Female,20.6,126,96,131.5,Former,97.8,Cardiovascular Disease,2023,Recovered,0.6,Moderate,0.5,Moderate,0.5,Moderate
+P1415,Victoria Miles,71,Male,24.6,108,65,159,Never,98.6,Diabetes,2024,Recovered,0.4,Moderate,0.7,High,0.3,Moderate
+P1932,Jason Chambers,38,Female,38.5,104,65,59.5,Former,97.9,Obesity,2019,Recovered,0.3,Moderate,0.3,Moderate,0.7,High
+P1765,William Horton,52,Male,31.5,110,61,113.6,Current,98.9,Obesity,2022,Recovered,0.6,Moderate,0.6,Moderate,0.8,High
+P1906,Daniel Landry,48,Male,33.2,104,67,129.8,Former,98.8,Obesity,2020,Recovered,0.5,Moderate,0.8,High,0.9,High
+P1835,David Vincent,54,Male,35.5,103,63,106.9,Current,99.3,Obesity,2024,Recovered,0.6,Moderate,0.6,Moderate,0.8,High
+P1887,Jessica Burns,25,Female,36.9,119,73,98.6,Never,98,Obesity,2022,Under Treatment,0.1,Low,0.2,Low,0.6,Moderate
+P1129,Kelly Lee,79,Male,27.7,139,86,106,Never,98.6,Cardiovascular Disease,2020,Recovered,0.6,Moderate,0.3,Moderate,0.2,Low
+P1637,Bethany Brown,44,Male,26,119,78,155,Current,97.6,Diabetes,2020,Recovered,0.4,Moderate,0.6,Moderate,0.4,Moderate
+P1402,Stephen Barnes,49,Female,27.4,107,68,151,Current,99.1,Diabetes,2019,Recovered,0.3,Moderate,0.7,High,0.5,Moderate
+P1784,Ann Arellano,83,Male,32,102,72,92.1,Current,99,Obesity,2024,Recovered,0.6,Moderate,0.6,Moderate,0.8,High
+P1770,Christina Rice,80,Female,33.5,118,62,123,Never,98.9,Obesity,2021,Under Treatment,0.3,Moderate,0.4,Moderate,0.8,High
+P1735,Matthew Caldwell,23,Female,31,104,78,118,Former,98.6,Obesity,2018,Recovered,0.3,Moderate,0.3,Moderate,0.7,High
+P1913,Michelle Romero,18,Male,38.4,117,67,114.2,Current,98.9,Obesity,2019,Under Treatment,0.4,Moderate,0.4,Moderate,0.6,Moderate
+P1219,Brooke Paul,36,Female,22.1,150,98,85.1,Former,99.7,Cardiovascular Disease,2019,Recovered,0.5,Moderate,0.1,Low,0.2,Low
+P1641,Gary Mathews,78,Female,19.3,119,78,178,Current,98.4,Diabetes,2021,Under Treatment,0.5,Moderate,0.7,High,0.5,Moderate
+P1915,Connor Harvey,30,Female,34.7,106,60,55.6,Never,98.7,Obesity,2018,Recovered,0.1,Low,0.2,Low,0.6,Moderate
+P1752,Rhonda Robbins,25,Female,37.7,101,73,114.5,Never,97.8,Obesity,2022,Recovered,0.1,Low,0.2,Low,0.6,Moderate
+P1806,Regina Bryant,78,Male,33.9,109,79,145.7,Former,98,Obesity,2023,Under Treatment,0.7,High,0.8,High,0.9,High
+P1919,Linda Johnson,77,Male,37.7,114,63,73.1,Current,98.7,Obesity,2024,Recovered,0.6,Moderate,0.6,Moderate,0.8,High
+P1624,Billy Garza,62,Male,19.6,108,77,174,Never,99.4,Diabetes,2023,Under Treatment,0.4,Moderate,0.7,High,0.3,Moderate
+P1874,Kimberly Crawford,81,Male,38.5,115,68,118.2,Former,98.4,Obesity,2022,Under Treatment,0.6,Moderate,0.6,Moderate,0.8,High
+P1760,Hailey Sanchez,83,Male,34.8,108,61,141.3,Former,98.4,Obesity,2019,Recovered,0.7,High,0.8,High,0.9,High
+P1386,Lori Patel,36,Female,18.7,109,72,168,Current,98.3,Diabetes,2018,Recovered,0.3,Moderate,0.5,Moderate,0.3,Moderate
+P1972,Kristina Bridges,56,Male,37.8,104,66,92.7,Former,98.2,Obesity,2019,Recovered,0.6,Moderate,0.6,Moderate,0.8,High
+P1509,Christopher West,82,Male,27.7,108,75,165,Current,98.8,Diabetes,2020,Critical,0.6,Moderate,0.8,High,0.4,Moderate
+P1267,Matthew Brown,24,Female,21.7,127,88,112.6,Current,97.6,Cardiovascular Disease,2019,Under Treatment,0.3,Moderate,0.1,Low,0.2,Low
+P1819,Kim Stokes,39,Male,38.3,119,74,161.1,Current,99.5,Obesity,2019,Recovered,0.5,Moderate,0.6,Moderate,0.7,High
+P1441,Holly Harris,51,Male,18.5,112,60,178,Never,98.1,Diabetes,2022,Recovered,0.4,Moderate,0.7,High,0.3,Moderate
+P1496,Monica Deleon,80,Male,27.5,115,67,151,Former,99.1,Diabetes,2022,Recovered,0.6,Moderate,0.8,High,0.4,Moderate
+P1112,Diane Daniel,73,Female,26.1,153,98,118.1,Never,97.7,Cardiovascular Disease,2022,Under Treatment,0.5,Moderate,0.2,Low,0.3,Moderate
+P1691,Nicole Kelley,43,Male,27.8,103,70,152,Never,99.1,Diabetes,2023,Recovered,0.2,Low,0.5,Moderate,0.3,Moderate
+P1232,Samantha Boyer,60,Female,20.9,146,86,89.7,Former,99.1,Cardiovascular Disease,2020,Recovered,0.7,High,0.3,Moderate,0.4,Moderate
+P1869,Jeff Hammond,45,Male,39.1,115,66,130.6,Current,98.9,Obesity,2022,Under Treatment,0.5,Moderate,0.8,High,0.9,High
+P1607,Nicholas Clarke,19,Female,23.1,100,70,139,Former,97.9,Diabetes,2018,Recovered,0.3,Moderate,0.5,Moderate,0.3,Moderate
+P1671,Mary Morris,54,Female,26.4,108,63,164,Former,98.8,Diabetes,2023,Recovered,0.5,Moderate,0.7,High,0.5,Moderate
+P1373,Russell Hunt,29,Female,22.3,108,74,166,Former,97.8,Diabetes,2021,Critical,0.3,Moderate,0.5,Moderate,0.3,Moderate
+P1981,Karen Moreno,35,Female,36.9,113,78,142.6,Current,98.4,Obesity,2018,Under Treatment,0.4,Moderate,0.5,Moderate,0.8,High
+P1842,Jason Kramer,56,Female,34.4,119,77,126.6,Former,99.3,Obesity,2024,Recovered,0.6,Moderate,0.7,High,1,High
+P1233,James Wu,50,Female,26.5,123,81,96.2,Current,99.2,Cardiovascular Disease,2024,Recovered,0.5,Moderate,0.3,Moderate,0.4,Moderate
+P1785,Daniel Lee,60,Male,35.9,109,68,135,Former,98.6,Obesity,2018,Recovered,0.7,High,0.8,High,0.9,High
+P1676,Alexis Smith,32,Female,24.4,104,72,178,Former,97.9,Diabetes,2022,Recovered,0.3,Moderate,0.5,Moderate,0.3,Moderate
+P1317,Sharon Mcbride,74,Male,25.8,149,94,90.4,Current,99.1,Cardiovascular Disease,2021,Under Treatment,0.8,High,0.4,Moderate,0.3,Moderate
+P1648,Gary Martin,38,Female,24.9,116,62,149,Never,98.6,Diabetes,2021,Recovered,0.1,Low,0.4,Moderate,0.2,Low
+P1410,Sharon Chambers,28,Male,21.8,103,78,158,Current,97,Diabetes,2023,Under Treatment,0.4,Moderate,0.6,Moderate,0.2,Low
+P1898,Robert Daniel,66,Female,32.8,114,76,121.8,Current,99.1,Obesity,2021,Critical,0.5,Moderate,0.5,Moderate,0.9,High
+P1709,Debra Stevens,35,Male,39.6,102,63,64.2,Current,98.6,Obesity,2024,Recovered,0.4,Moderate,0.4,Moderate,0.6,Moderate
+P1358,Lisa Long,43,Female,25.9,117,79,136,Never,99.4,Diabetes,2020,Recovered,0.1,Low,0.4,Moderate,0.4,Moderate
+P1258,Melissa Cooper,56,Female,23.3,125,91,58.1,Former,97.8,Cardiovascular Disease,2022,Recovered,0.5,Moderate,0.3,Moderate,0.4,Moderate
+P1744,Taylor Ellison,50,Female,38.2,112,74,107.8,Current,96.4,Obesity,2021,Critical,0.5,Moderate,0.5,Moderate,0.9,High
+P1627,Brian Wright,43,Male,22.9,107,75,177,Current,98.8,Diabetes,2023,Under Treatment,0.4,Moderate,0.6,Moderate,0.4,Moderate
+P1632,Jennifer Kirk,34,Male,26.2,114,63,160,Former,98.8,Diabetes,2024,Recovered,0.4,Moderate,0.6,Moderate,0.2,Low
+P1282,Maria Hall,60,Male,24.9,150,85,83.9,Former,97.4,Cardiovascular Disease,2020,Under Treatment,0.8,High,0.4,Moderate,0.3,Moderate
+P1376,Michele Armstrong,25,Male,22.1,110,71,146,Current,97.9,Diabetes,2019,Recovered,0.4,Moderate,0.6,Moderate,0.2,Low
+P1384,Michael Glover,22,Female,28.2,112,61,177,Former,100.5,Diabetes,2019,Critical,0.3,Moderate,0.5,Moderate,0.3,Moderate
+P1224,Mr. Jimmy Soto DVM,47,Female,20.7,149,86,96.2,Former,98.4,Cardiovascular Disease,2020,Recovered,0.5,Moderate,0.3,Moderate,0.4,Moderate
+P1953,Veronica Bailey,63,Female,36.1,112,78,117.9,Former,99.1,Obesity,2024,Recovered,0.5,Moderate,0.5,Moderate,0.9,High
+P1814,Matthew Woodward,37,Male,38,112,62,87.9,Never,98.1,Obesity,2023,Under Treatment,0.2,Low,0.3,Moderate,0.5,Moderate
+P1472,Mary Torres,56,Female,19.3,101,76,157,Former,97.1,Diabetes,2020,Recovered,0.5,Moderate,0.7,High,0.5,Moderate
+P1347,Kayla Smith,81,Male,28.2,142,93,142.6,Never,98.5,Cardiovascular Disease,2022,Recovered,0.7,High,0.5,Moderate,0.3,Moderate
+P1505,Judy Washington,33,Male,23.1,119,67,128,Never,98.4,Diabetes,2022,Recovered,0.2,Low,0.5,Moderate,0.1,Low
+P1639,Pedro Brown,30,Male,23.1,116,74,173,Former,98.3,Diabetes,2019,Recovered,0.4,Moderate,0.6,Moderate,0.2,Low
+P1987,Linda Perez,83,Male,31.8,113,69,116.4,Current,98.5,Obesity,2021,Recovered,0.6,Moderate,0.6,Moderate,0.8,High
+P1928,Suzanne Bryant,27,Male,38.6,106,73,104,Former,98.8,Obesity,2023,Critical,0.4,Moderate,0.4,Moderate,0.6,Moderate
+P1905,Joseph Murphy,83,Male,35.1,114,76,110.2,Former,98.5,Obesity,2019,Recovered,0.6,Moderate,0.6,Moderate,0.8,High
+P1619,Andrew Jones,29,Female,22,119,67,164,Never,97.7,Diabetes,2021,Recovered,0.1,Low,0.4,Moderate,0.2,Low
+P1855,Christian Robinson,68,Female,31.6,110,66,105.9,Never,98.9,Obesity,2021,Under Treatment,0.3,Moderate,0.4,Moderate,0.8,High
+P1803,Kathleen Garcia,46,Female,38.1,104,70,115.3,Never,97.2,Obesity,2022,Recovered,0.1,Low,0.4,Moderate,0.8,High
+P1645,Justin Moore,47,Male,21.8,101,74,149,Former,97.2,Diabetes,2024,Recovered,0.4,Moderate,0.8,High,0.4,Moderate
+P1846,Andrew Wells,72,Male,35.5,114,75,84.6,Current,99.1,Obesity,2018,Under Treatment,0.6,Moderate,0.6,Moderate,0.8,High
+P1556,Crystal Watkins,43,Male,28,108,68,144,Never,99,Diabetes,2024,Under Treatment,0.2,Low,0.5,Moderate,0.3,Moderate
+P1957,Michael Hamilton,29,Male,35.3,107,66,70,Current,98.6,Obesity,2018,Under Treatment,0.4,Moderate,0.4,Moderate,0.6,Moderate
+P1577,Robert Travis,19,Male,27.4,119,61,172,Current,97.6,Diabetes,2020,Under Treatment,0.4,Moderate,0.6,Moderate,0.2,Low
+P1795,Michael Santiago,65,Female,31.1,116,78,114,Never,98.1,Obesity,2022,Recovered,0.3,Moderate,0.4,Moderate,0.8,High
+P1085,Margaret Gallegos,33,Male,25.8,158,98,87.7,Never,98.4,Cardiovascular Disease,2021,Critical,0.4,Moderate,0.1,Low,0,Low
+P1242,Adrian Hubbard,79,Female,25.4,137,82,122.8,Current,97.5,Cardiovascular Disease,2023,Recovered,0.7,High,0.3,Moderate,0.4,Moderate
+P1698,Raymond Blair,71,Male,20.7,101,67,155,Former,98.1,Diabetes,2018,Under Treatment,0.6,Moderate,0.8,High,0.4,Moderate
+P1159,Robin Garcia,58,Male,28.1,122,83,60.8,Former,99.1,Cardiovascular Disease,2024,Recovered,0.6,Moderate,0.4,Moderate,0.3,Moderate
+P1524,Matthew Smith,24,Male,20.6,106,65,135,Never,99.6,Diabetes,2021,Critical,0.2,Low,0.5,Moderate,0.1,Low
+P1035,Glenn Ramirez,67,Female,26.6,147,97,130.3,Former,98.3,Cardiovascular Disease,2018,Under Treatment,0.8,High,0.5,Moderate,0.5,Moderate
+P1540,Catherine Black,43,Male,27.2,102,63,132,Current,99.1,Diabetes,2018,Under Treatment,0.4,Moderate,0.6,Moderate,0.4,Moderate
+P1170,Grace Vazquez,36,Male,25.9,145,95,120.5,Never,97.3,Cardiovascular Disease,2018,Recovered,0.4,Moderate,0.1,Low,0,Low
+P1654,Joseph Lee,42,Male,23.8,113,78,152,Never,99.1,Diabetes,2023,Recovered,0.2,Low,0.5,Moderate,0.3,Moderate
+P1890,William Ross,69,Female,32.3,117,71,112.4,Former,98,Obesity,2022,Under Treatment,0.5,Moderate,0.5,Moderate,0.9,High
+P1857,Kenneth Young,76,Male,39.8,112,64,78.4,Never,98.8,Obesity,2023,Under Treatment,0.4,Moderate,0.5,Moderate,0.7,High
+P1847,Gregory Stanton,59,Male,34.2,106,68,65.2,Never,98.4,Obesity,2019,Recovered,0.4,Moderate,0.5,Moderate,0.7,High
+P1944,Dr. Ryan Kline,55,Male,33.4,109,72,100.4,Former,99.5,Obesity,2021,Critical,0.6,Moderate,0.6,Moderate,0.8,High
+P1733,Colin Fox,83,Female,33.2,101,77,106.9,Never,98,Obesity,2022,Under Treatment,0.3,Moderate,0.4,Moderate,0.8,High
+P1095,Emily Payne,59,Male,23.5,154,83,100.1,Current,99,Cardiovascular Disease,2022,Recovered,0.8,High,0.4,Moderate,0.3,Moderate
+P1563,Katherine Davis,71,Male,28,109,60,142,Current,98.4,Diabetes,2022,Under Treatment,0.6,Moderate,0.8,High,0.4,Moderate
+P1240,Brandi Smith,68,Female,29.1,138,94,100,Current,98.5,Cardiovascular Disease,2024,Recovered,0.7,High,0.3,Moderate,0.4,Moderate
+P1742,Kurt Sims,82,Female,35.3,112,60,116.7,Never,98.5,Obesity,2022,Recovered,0.3,Moderate,0.4,Moderate,0.8,High
+P1574,Mrs. Jessica Smith DDS,26,Female,29.1,116,73,177,Never,98,Diabetes,2023,Recovered,0.1,Low,0.4,Moderate,0.2,Low
+P1690,Joseph Nelson,27,Male,22.7,107,76,180,Former,98.6,Diabetes,2022,Recovered,0.4,Moderate,0.6,Moderate,0.2,Low
+P1460,Alicia Myers,60,Female,19.5,109,70,140,Former,98.6,Diabetes,2020,Under Treatment,0.5,Moderate,0.7,High,0.5,Moderate
+P1553,Kathryn Lewis,21,Female,29.1,103,75,139,Former,98.8,Diabetes,2021,Recovered,0.3,Moderate,0.5,Moderate,0.3,Moderate
+P1888,Mrs. Bonnie Ruiz,40,Male,31.2,118,79,80.6,Never,98.7,Obesity,2022,Under Treatment,0.2,Low,0.3,Moderate,0.7,High
+P1206,Christopher Burgess,69,Female,19.1,140,95,122.2,Never,99.2,Cardiovascular Disease,2021,Under Treatment,0.5,Moderate,0.2,Low,0.3,Moderate
+P1392,Luke Hurley,23,Male,18.5,102,73,166,Former,99.2,Diabetes,2020,Under Treatment,0.4,Moderate,0.6,Moderate,0.2,Low
+P1794,Linda Walker,29,Male,36.6,116,65,122,Current,97.9,Obesity,2020,Recovered,0.4,Moderate,0.4,Moderate,0.6,Moderate
+P1397,Christopher Hill,79,Female,18.5,117,70,149,Current,99.2,Diabetes,2021,Under Treatment,0.5,Moderate,0.7,High,0.5,Moderate
+P1766,Charles Farrell,42,Female,35.9,100,61,96.8,Never,97.8,Obesity,2018,Recovered,0.1,Low,0.2,Low,0.8,High
+P1848,Brian Ramirez,28,Female,32.1,106,63,135.9,Never,99,Obesity,2019,Recovered,0.2,Low,0.4,Moderate,0.7,High
+P1217,David Thompson,48,Male,28.2,144,83,74.4,Former,99,Cardiovascular Disease,2024,Recovered,0.6,Moderate,0.4,Moderate,0.3,Moderate
+P1004,Daniel Franklin,18,Female,21.9,144,82,85.7,Never,97.3,Cardiovascular Disease,2018,Recovered,0.3,Moderate,0,Low,0.1,Low
+P1768,Larry Johnson,47,Female,32.1,106,63,100.1,Current,98.7,Obesity,2018,Under Treatment,0.3,Moderate,0.5,Moderate,0.9,High
+P1642,Cynthia Booth,51,Male,22,104,73,171,Never,98.3,Diabetes,2023,Recovered,0.4,Moderate,0.7,High,0.3,Moderate
+P1929,Christopher Johnston,68,Female,38.9,106,67,119.5,Former,98.1,Obesity,2024,Under Treatment,0.5,Moderate,0.5,Moderate,0.9,High
+P1612,Michael Wright,27,Male,23.8,105,78,172,Never,99.5,Diabetes,2024,Recovered,0.2,Low,0.5,Moderate,0.1,Low
+P1738,Jeffery Frost,66,Female,39.2,114,75,102.2,Current,98.1,Obesity,2018,Recovered,0.5,Moderate,0.5,Moderate,0.9,High
+P1546,Hailey Lam,46,Male,26.7,105,78,138,Former,98,Diabetes,2022,Critical,0.4,Moderate,0.8,High,0.4,Moderate
+P1725,Tyler Fox,26,Female,32.2,115,76,92.3,Current,98.7,Obesity,2023,Under Treatment,0.3,Moderate,0.3,Moderate,0.7,High
+P1683,Jenna Suarez,63,Female,23.9,116,71,160,Never,99.1,Diabetes,2023,Recovered,0.3,Moderate,0.6,Moderate,0.4,Moderate
+P1098,Melissa Soto,74,Male,29.5,127,99,75.7,Former,98.5,Cardiovascular Disease,2020,Recovered,0.6,Moderate,0.4,Moderate,0.3,Moderate
+P1804,Mason Palmer,47,Male,38.5,100,67,150.2,Former,99.4,Obesity,2024,Recovered,0.5,Moderate,0.8,High,0.9,High
+P1727,Kimberly Ferrell,79,Male,35.6,104,60,130.7,Current,99,Obesity,2018,Recovered,0.7,High,0.8,High,0.9,High
+P1573,Nathan Lucas,68,Male,23.8,113,68,144,Current,97.1,Diabetes,2020,Under Treatment,0.6,Moderate,0.8,High,0.4,Moderate
+P1406,Jeffrey Johnson,75,Female,27.2,102,70,156,Never,98.2,Diabetes,2021,Under Treatment,0.3,Moderate,0.6,Moderate,0.4,Moderate
+P1502,David Johnson,50,Male,21.4,105,63,146,Former,98.2,Diabetes,2019,Recovered,0.6,Moderate,0.8,High,0.4,Moderate
+P1047,Erika Turner,52,Female,19.1,159,100,74.2,Current,98.9,Cardiovascular Disease,2023,Critical,0.7,High,0.3,Moderate,0.4,Moderate
+P1032,Kelly Barron,36,Female,25,158,91,96.9,Never,96.8,Cardiovascular Disease,2021,Recovered,0.3,Moderate,0,Low,0.1,Low
+P1779,Lindsay Colon,36,Male,35.1,115,72,122.3,Never,100.4,Obesity,2021,Recovered,0.2,Low,0.3,Moderate,0.5,Moderate
+P1839,John Gill,60,Female,34.4,111,67,142.4,Former,99,Obesity,2022,Recovered,0.6,Moderate,0.7,High,1,High
+P1200,Joseph Stevens,23,Male,18.8,138,95,82.3,Never,98.7,Cardiovascular Disease,2019,Under Treatment,0.4,Moderate,0.1,Low,0,Low
+P1134,Thomas Ryan,31,Female,20.7,141,88,100.9,Current,99.4,Cardiovascular Disease,2021,Recovered,0.5,Moderate,0.1,Low,0.2,Low
+P1027,Rebecca Anderson,49,Female,20.1,141,86,106.2,Current,100.2,Cardiovascular Disease,2021,Recovered,0.5,Moderate,0.3,Moderate,0.4,Moderate
+P1880,Gloria Dorsey,65,Male,34.5,107,70,75.1,Never,99.2,Obesity,2019,Recovered,0.4,Moderate,0.5,Moderate,0.7,High
+P1230,Kimberly Miller,78,Female,27.3,138,96,124.8,Current,99.3,Cardiovascular Disease,2019,Recovered,0.7,High,0.3,Moderate,0.4,Moderate
+P1489,Whitney Tyler,45,Male,24.5,117,76,142,Current,98.7,Diabetes,2021,Under Treatment,0.4,Moderate,0.8,High,0.4,Moderate
+P1772,Courtney Bauer,48,Female,38.1,114,76,105.1,Former,98.5,Obesity,2019,Recovered,0.3,Moderate,0.5,Moderate,0.9,High
+P1378,Ann Robinson,40,Female,19.9,108,79,179,Current,98.3,Diabetes,2021,Recovered,0.3,Moderate,0.5,Moderate,0.5,Moderate
+P1288,Kathy Allen,79,Female,27.9,133,89,90.3,Never,98,Cardiovascular Disease,2021,Under Treatment,0.5,Moderate,0.2,Low,0.3,Moderate
+P1418,Brendan Robertson,31,Male,24.9,109,61,151,Former,98.1,Diabetes,2022,Critical,0.4,Moderate,0.6,Moderate,0.2,Low
+P1674,Krystal Ayala,47,Male,28.3,113,62,178,Never,97.7,Diabetes,2018,Critical,0.2,Low,0.7,High,0.3,Moderate
+P1391,Ryan Jones,38,Male,22.1,102,63,169,Current,98.5,Diabetes,2021,Recovered,0.4,Moderate,0.6,Moderate,0.2,Low
+P1592,Mary Walters,83,Male,25.6,108,74,166,Current,97.4,Diabetes,2020,Recovered,0.6,Moderate,0.8,High,0.4,Moderate
+P1498,Molly Price,32,Male,20.3,115,67,131,Former,98.7,Diabetes,2023,Recovered,0.4,Moderate,0.6,Moderate,0.2,Low
+P1138,Frank Robles,76,Male,19.5,136,98,151.3,Never,98.6,Cardiovascular Disease,2024,Recovered,0.7,High,0.5,Moderate,0.3,Moderate
+P1062,Karen Mendez,34,Female,28.6,157,91,113.5,Former,98.7,Cardiovascular Disease,2018,Critical,0.5,Moderate,0.1,Low,0.2,Low
+P1471,Wendy Harris,45,Male,26.2,101,77,130,Current,98.2,Diabetes,2018,Recovered,0.4,Moderate,0.8,High,0.4,Moderate
+P1647,Jared Harris,26,Male,25.3,108,65,134,Current,100.8,Diabetes,2018,Recovered,0.4,Moderate,0.6,Moderate,0.2,Low
+P1128,Jessica Smith,25,Male,22.5,137,81,113.9,Current,99.6,Cardiovascular Disease,2022,Recovered,0.6,Moderate,0.2,Low,0.1,Low
+P1976,Ashley Hughes,46,Female,37.7,108,61,82.6,Former,97.7,Obesity,2021,Recovered,0.3,Moderate,0.5,Moderate,0.9,High
+P1520,Justin Smith,62,Male,19.1,111,77,173,Current,98.8,Diabetes,2022,Under Treatment,0.6,Moderate,0.8,High,0.4,Moderate
+P1838,Joshua Anderson,56,Male,38.3,102,68,91.5,Current,98.2,Obesity,2021,Recovered,0.6,Moderate,0.6,Moderate,0.8,High
+P1962,Bonnie Richardson,21,Male,36.5,100,60,139.8,Current,97.9,Obesity,2022,Recovered,0.5,Moderate,0.6,Moderate,0.7,High
+P1064,Kayla Robbins,69,Female,18.6,130,86,133.8,Current,97.7,Cardiovascular Disease,2022,Recovered,0.8,High,0.5,Moderate,0.5,Moderate
+P1812,Tony Anderson,40,Female,35.1,108,71,116.1,Never,98.9,Obesity,2023,Recovered,0.1,Low,0.2,Low,0.8,High
+P1014,Mary Love,43,Male,28.5,134,86,71.7,Current,98.1,Cardiovascular Disease,2020,Recovered,0.6,Moderate,0.2,Low,0.3,Moderate
+P1156,Samuel Hernandez,45,Female,28.4,158,83,105.1,Never,99.3,Cardiovascular Disease,2022,Under Treatment,0.3,Moderate,0.2,Low,0.3,Moderate
+P1040,Ashley Mcgrath,65,Female,18.7,157,97,117.5,Current,99.3,Cardiovascular Disease,2023,Recovered,0.7,High,0.3,Moderate,0.4,Moderate
+P1492,Michael Freeman,48,Male,19.1,118,66,179,Current,99.6,Diabetes,2019,Under Treatment,0.4,Moderate,0.8,High,0.4,Moderate
+P1379,Emily Johnson,18,Male,19.7,100,64,135,Former,98,Diabetes,2020,Critical,0.4,Moderate,0.6,Moderate,0.2,Low
+P1187,Claire Clark,46,Female,29.1,135,84,87.7,Never,98.9,Cardiovascular Disease,2022,Critical,0.3,Moderate,0.2,Low,0.3,Moderate
+P1763,Kristin Kent,70,Female,37.9,103,64,108.4,Former,99,Obesity,2024,Critical,0.5,Moderate,0.5,Moderate,0.9,High
+P1216,Patricia Boyer,64,Female,23.7,128,97,123.4,Former,98.3,Cardiovascular Disease,2018,Recovered,0.5,Moderate,0.3,Moderate,0.4,Moderate
+P1791,Mary Combs,55,Female,35.1,100,76,55.1,Former,98.1,Obesity,2019,Recovered,0.5,Moderate,0.5,Moderate,0.9,High
+P1052,Raymond Horton,55,Male,18.8,138,84,105.9,Former,99.7,Cardiovascular Disease,2019,Recovered,0.8,High,0.4,Moderate,0.3,Moderate
+P1878,Peter Bonilla,28,Male,33,109,65,113.6,Never,98.8,Obesity,2023,Under Treatment,0.2,Low,0.3,Moderate,0.5,Moderate
+P1337,Johnathan Powers,53,Female,24.2,138,94,131.2,Never,99,Cardiovascular Disease,2019,Critical,0.6,Moderate,0.4,Moderate,0.4,Moderate
+P1748,Justin Hoffman,84,Female,39.9,102,71,127.3,Former,98,Obesity,2020,Under Treatment,0.6,Moderate,0.7,High,1,High
+P1719,Bill Smith,32,Male,37,113,68,124.6,Former,97.7,Obesity,2022,Recovered,0.4,Moderate,0.4,Moderate,0.6,Moderate
+P1724,Traci Weeks,76,Female,39.2,117,77,90,Former,98.2,Obesity,2022,Critical,0.5,Moderate,0.5,Moderate,0.9,High
+P1295,William White,36,Male,19.5,125,94,62.3,Never,98.5,Cardiovascular Disease,2024,Recovered,0.2,Low,0.1,Low,0,Low
+P1701,Jeffrey Fleming,20,Male,35.1,108,78,100.2,Never,97.9,Obesity,2018,Recovered,0.2,Low,0.3,Moderate,0.5,Moderate
+P1251,Rose Cruz,79,Male,22.8,126,94,135,Former,98.6,Cardiovascular Disease,2023,Recovered,0.7,High,0.6,Moderate,0.4,Moderate
+P1726,Heather Cox,28,Male,39.7,107,60,144.8,Former,97.4,Obesity,2018,Recovered,0.5,Moderate,0.6,Moderate,0.7,High
+P1461,Jennifer Burns,77,Male,26.8,104,74,147,Never,97.8,Diabetes,2019,Recovered,0.4,Moderate,0.7,High,0.3,Moderate
+P1455,Matthew Reyes,56,Male,28.6,111,68,169,Former,99.1,Diabetes,2024,Recovered,0.6,Moderate,0.8,High,0.4,Moderate
+P1996,Kimberly Massey,81,Male,39.1,112,72,119.5,Former,99,Obesity,2018,Recovered,0.6,Moderate,0.6,Moderate,0.8,High
+P1815,Claudia Garrett,81,Male,39.6,112,66,96.1,Former,98.3,Obesity,2020,Under Treatment,0.6,Moderate,0.6,Moderate,0.8,High
+P1862,Lori Smith DDS,56,Male,32,119,73,106.7,Never,97.9,Obesity,2022,Under Treatment,0.4,Moderate,0.5,Moderate,0.7,High
+P1269,Amanda Phillips,51,Male,26.9,136,100,151.7,Never,97.9,Cardiovascular Disease,2019,Under Treatment,0.7,High,0.5,Moderate,0.3,Moderate
+P1201,Charles King,70,Female,22.7,155,99,86.4,Former,98.3,Cardiovascular Disease,2024,Recovered,0.7,High,0.3,Moderate,0.4,Moderate
+P1161,Kimberly Hall,71,Female,23.9,126,98,150.4,Former,99.1,Cardiovascular Disease,2018,Under Treatment,0.6,Moderate,0.5,Moderate,0.5,Moderate
+P1555,Tanner Clark,40,Female,27.8,105,75,159,Never,99.2,Diabetes,2023,Critical,0.1,Low,0.4,Moderate,0.4,Moderate
+P1729,Matthew Carey,46,Female,36.3,105,70,143.1,Current,98.3,Obesity,2020,Recovered,0.4,Moderate,0.7,High,1,High
+P1401,Maria Byrd,22,Male,25.6,112,74,145,Former,97.8,Diabetes,2020,Recovered,0.4,Moderate,0.6,Moderate,0.2,Low
+P1702,Anthony Clark,28,Female,39.9,101,74,124.6,Former,98.8,Obesity,2018,Recovered,0.3,Moderate,0.3,Moderate,0.7,High
+P1476,Amber Mullen,77,Female,25.1,109,69,127,Current,98,Diabetes,2022,Recovered,0.5,Moderate,0.7,High,0.5,Moderate
+P1821,Christopher White,65,Male,38.3,101,65,74.6,Current,98.2,Obesity,2018,Under Treatment,0.6,Moderate,0.6,Moderate,0.8,High
+P1771,Julie Johnson,53,Male,34.3,104,64,115.5,Never,99.5,Obesity,2019,Under Treatment,0.4,Moderate,0.5,Moderate,0.7,High
+P1105,Ann Alvarez,57,Male,23.7,127,94,135.2,Former,99.2,Cardiovascular Disease,2018,Recovered,0.7,High,0.6,Moderate,0.4,Moderate
+P1565,Scott Smith,35,Male,24.1,107,77,150,Former,98.7,Diabetes,2020,Under Treatment,0.4,Moderate,0.6,Moderate,0.2,Low
+P1389,Pamela Frazier,31,Female,19.8,114,75,141,Never,97.7,Diabetes,2024,Under Treatment,0.1,Low,0.4,Moderate,0.2,Low
+P1001,Martin Dudley,34,Female,20.5,147,92,107.7,Never,98.7,Cardiovascular Disease,2018,Critical,0.3,Moderate,0,Low,0.1,Low
+P1937,Sabrina Dunn,63,Male,33.3,104,74,107.8,Never,99.3,Obesity,2022,Recovered,0.4,Moderate,0.5,Moderate,0.7,High
+P1982,Diana Bartlett,29,Female,32.5,106,70,123.7,Current,98.3,Obesity,2024,Critical,0.3,Moderate,0.3,Moderate,0.7,High
+P1561,Jeffrey Fernandez,82,Female,23.8,103,68,132,Never,99.5,Diabetes,2023,Recovered,0.3,Moderate,0.6,Moderate,0.4,Moderate
+P1080,James Goodman,42,Female,22.7,148,97,108.5,Current,99.5,Cardiovascular Disease,2021,Recovered,0.5,Moderate,0.1,Low,0.4,Moderate
+P1205,James Padilla,28,Female,28.5,129,81,156.4,Current,99.8,Cardiovascular Disease,2018,Recovered,0.4,Moderate,0.3,Moderate,0.3,Moderate
+P1034,Dr. Joshua Klein,53,Male,26.4,156,96,115.6,Former,98.8,Cardiovascular Disease,2022,Recovered,0.8,High,0.4,Moderate,0.3,Moderate
+P1775,Scott Rice,46,Male,34.5,100,71,101.3,Current,99,Obesity,2024,Under Treatment,0.4,Moderate,0.6,Moderate,0.8,High
+P1508,Johnathan Moore,19,Male,27.8,118,60,129,Never,99.6,Diabetes,2022,Recovered,0.2,Low,0.5,Moderate,0.1,Low
+P1427,Dr. Edwin Flores,78,Male,24,107,79,134,Current,98.9,Diabetes,2023,Recovered,0.6,Moderate,0.8,High,0.4,Moderate
+P1454,Christina Fischer,41,Female,24.1,102,78,165,Former,98.2,Diabetes,2020,Recovered,0.3,Moderate,0.5,Moderate,0.5,Moderate
+P1366,Anthony Ritter,49,Female,29,116,68,174,Never,98.3,Diabetes,2022,Under Treatment,0.1,Low,0.6,Moderate,0.4,Moderate
+P1091,Aaron Sanchez,68,Female,21.1,127,89,121.6,Current,98.8,Cardiovascular Disease,2024,Recovered,0.5,Moderate,0.3,Moderate,0.4,Moderate
+P1339,Allison Barr,52,Male,18.9,128,99,80.5,Current,97.7,Cardiovascular Disease,2022,Under Treatment,0.6,Moderate,0.4,Moderate,0.3,Moderate
+P1897,Matthew Morgan,80,Female,38.3,102,65,114.3,Former,98.5,Obesity,2022,Recovered,0.5,Moderate,0.5,Moderate,0.9,High
+P1564,Lauren Rodriguez,62,Male,26,115,61,142,Current,99.4,Diabetes,2022,Recovered,0.6,Moderate,0.8,High,0.4,Moderate
+P1345,Shannon Baxter,29,Female,24.6,143,87,148.2,Current,97.1,Cardiovascular Disease,2019,Recovered,0.6,Moderate,0.3,Moderate,0.3,Moderate
+P1776,Jasmine Harper,81,Male,33.1,119,69,132.2,Never,99.7,Obesity,2019,Recovered,0.5,Moderate,0.7,High,0.8,High
+P1241,Katelyn Jones,53,Female,23.5,158,85,129,Never,99.4,Cardiovascular Disease,2020,Recovered,0.6,Moderate,0.4,Moderate,0.4,Moderate
+P1013,Wanda Booker,77,Male,22.3,160,96,111.5,Never,98.3,Cardiovascular Disease,2018,Recovered,0.6,Moderate,0.3,Moderate,0.2,Low
+P1315,James Woods,75,Female,25,151,97,119.7,Current,99,Cardiovascular Disease,2022,Critical,0.7,High,0.3,Moderate,0.4,Moderate
+P1600,Deborah Hughes,59,Female,20.9,105,63,146,Former,98.6,Diabetes,2023,Under Treatment,0.5,Moderate,0.7,High,0.5,Moderate
+P1387,Janet Patterson,81,Male,28.4,105,63,174,Former,99.5,Diabetes,2018,Recovered,0.6,Moderate,0.8,High,0.4,Moderate
+P1273,Brittany Clayton,39,Male,25.6,131,97,101.3,Never,99.3,Cardiovascular Disease,2023,Recovered,0.4,Moderate,0.1,Low,0,Low
+P1166,Monica Howard,68,Female,22.4,158,92,90.7,Never,97.6,Cardiovascular Disease,2018,Under Treatment,0.5,Moderate,0.2,Low,0.3,Moderate
+P1840,Rebecca Miles,64,Male,32.1,101,71,119.5,Never,99,Obesity,2020,Recovered,0.4,Moderate,0.5,Moderate,0.7,High
+P1992,Amanda Bowers,84,Male,36.1,116,75,140.8,Former,98.5,Obesity,2022,Recovered,0.7,High,0.8,High,0.9,High
+P1646,Stacie Holland,80,Male,24.7,101,77,145,Never,98.7,Diabetes,2022,Under Treatment,0.4,Moderate,0.7,High,0.3,Moderate
+P1818,Charlene Hayden,62,Female,35.3,115,71,50.2,Current,98.1,Obesity,2021,Under Treatment,0.5,Moderate,0.5,Moderate,0.9,High
+P1484,Jeffrey Barry,44,Female,22.7,111,68,128,Current,99.8,Diabetes,2023,Recovered,0.3,Moderate,0.5,Moderate,0.5,Moderate
+P1980,Kayla Fernandez,36,Male,38.6,101,70,132.8,Former,99.3,Obesity,2018,Recovered,0.5,Moderate,0.6,Moderate,0.7,High
+P1504,Megan Adams,74,Female,27.7,109,79,171,Current,98.1,Diabetes,2018,Recovered,0.5,Moderate,0.7,High,0.5,Moderate
+P1831,Scott Schmitt,77,Male,31.4,117,61,120.7,Never,97.7,Obesity,2019,Under Treatment,0.4,Moderate,0.5,Moderate,0.7,High
+P1243,Gerald Carlson,46,Male,19.2,132,98,103,Never,98.3,Cardiovascular Disease,2021,Recovered,0.4,Moderate,0.3,Moderate,0.2,Low
+P1566,Garrett Rios,68,Male,25.8,106,65,154,Current,98.9,Diabetes,2024,Recovered,0.6,Moderate,0.8,High,0.4,Moderate
+P1875,Sara Jones,45,Female,34,107,64,122.9,Former,98.8,Obesity,2024,Recovered,0.3,Moderate,0.5,Moderate,0.9,High
+P1562,Katrina Schaefer,32,Female,18.5,107,78,128,Current,99.5,Diabetes,2019,Recovered,0.3,Moderate,0.5,Moderate,0.3,Moderate
+P1686,Alejandro Harris,40,Male,26.8,118,62,164,Former,99.2,Diabetes,2019,Critical,0.4,Moderate,0.6,Moderate,0.4,Moderate
+P1189,Sharon Prince,64,Male,20.3,125,83,124.3,Current,99.3,Cardiovascular Disease,2019,Under Treatment,0.6,Moderate,0.4,Moderate,0.3,Moderate
+P1782,Timothy Hunt,22,Male,35.1,116,77,95.5,Never,98.8,Obesity,2023,Under Treatment,0.2,Low,0.3,Moderate,0.5,Moderate
+P1699,Kristin Mason,27,Female,25.9,105,63,143,Never,97.6,Diabetes,2023,Recovered,0.1,Low,0.4,Moderate,0.2,Low
+P1475,Andrew Short,69,Male,23.8,112,75,167,Current,98.5,Diabetes,2020,Recovered,0.6,Moderate,0.8,High,0.4,Moderate
+P1681,Jose Mitchell,70,Female,28,114,77,130,Former,99.3,Diabetes,2020,Recovered,0.5,Moderate,0.7,High,0.5,Moderate
+P1510,Joshua Simon,27,Female,27.3,119,78,155,Current,98.6,Diabetes,2019,Recovered,0.3,Moderate,0.5,Moderate,0.3,Moderate
+P1058,Jackie Carpenter,29,Female,24.7,150,88,114.7,Never,99,Cardiovascular Disease,2021,Critical,0.3,Moderate,0,Low,0.1,Low
+P1474,Thomas Villarreal,39,Male,21.8,103,78,157,Never,98.4,Diabetes,2018,Recovered,0.2,Low,0.5,Moderate,0.1,Low
+P1560,Krista Rangel,56,Male,23.8,110,69,127,Never,97.9,Diabetes,2023,Recovered,0.4,Moderate,0.7,High,0.3,Moderate
+P1856,Marcus Nelson,40,Male,36.6,118,76,111.2,Current,98.5,Obesity,2021,Recovered,0.4,Moderate,0.4,Moderate,0.8,High
+P1747,Jessica Key,68,Female,36.7,113,76,129.2,Never,98.8,Obesity,2022,Under Treatment,0.4,Moderate,0.6,Moderate,0.9,High
+P1252,John Miller,43,Male,24.8,156,98,94.8,Former,98.1,Cardiovascular Disease,2023,Recovered,0.6,Moderate,0.2,Low,0.3,Moderate
+P1021,Lindsay King,46,Male,22.5,141,85,119.1,Former,98.4,Cardiovascular Disease,2023,Recovered,0.6,Moderate,0.4,Moderate,0.3,Moderate
+P1313,Douglas Campos,25,Male,29,149,89,117.8,Former,97.9,Cardiovascular Disease,2020,Recovered,0.6,Moderate,0.2,Low,0.1,Low
+P1459,Timothy Fitzpatrick,22,Female,20.7,101,73,176,Former,99.4,Diabetes,2018,Under Treatment,0.3,Moderate,0.5,Moderate,0.3,Moderate
+P1160,Brenda Bean,83,Female,24.5,141,85,160.4,Never,98.4,Cardiovascular Disease,2018,Recovered,0.6,Moderate,0.4,Moderate,0.4,Moderate
+P1276,Terry Adams,76,Female,21.3,138,89,142.3,Current,99.6,Cardiovascular Disease,2024,Critical,0.8,High,0.5,Moderate,0.5,Moderate
+P1955,Joe Torres,24,Female,32.1,119,73,100.1,Current,99.7,Obesity,2024,Under Treatment,0.3,Moderate,0.3,Moderate,0.7,High
+P1191,Hayden Perry,73,Female,19.4,144,100,82.4,Former,98.5,Cardiovascular Disease,2024,Recovered,0.7,High,0.3,Moderate,0.4,Moderate
+P1385,Morgan Norris,70,Male,25.9,100,71,169,Former,97.9,Diabetes,2024,Under Treatment,0.6,Moderate,0.8,High,0.4,Moderate
+P1805,John Bridges,53,Female,36.3,115,74,112.2,Never,97.1,Obesity,2022,Recovered,0.3,Moderate,0.4,Moderate,0.8,High
+P1413,Barbara Duke,78,Female,28.1,109,67,133,Former,97.6,Diabetes,2022,Critical,0.5,Moderate,0.7,High,0.5,Moderate
+P1491,John Roth,30,Female,19.2,115,79,160,Current,97.6,Diabetes,2023,Recovered,0.3,Moderate,0.5,Moderate,0.3,Moderate
+P1343,Jacob Lucas,54,Female,18.4,133,84,122.7,Former,99.6,Cardiovascular Disease,2019,Recovered,0.7,High,0.3,Moderate,0.4,Moderate
+P1769,Linda Clark,48,Female,34.6,107,62,146.2,Current,98.7,Obesity,2020,Recovered,0.4,Moderate,0.7,High,1,High
+P1308,Kristy Jennings,60,Female,21.3,146,90,124.2,Current,98.9,Cardiovascular Disease,2020,Recovered,0.7,High,0.3,Moderate,0.4,Moderate
+P1661,Steven Phillips,59,Female,18.5,110,72,167,Current,97,Diabetes,2024,Critical,0.5,Moderate,0.7,High,0.5,Moderate
+P1130,Samuel Martinez,36,Male,18.4,148,86,144.1,Current,97.8,Cardiovascular Disease,2023,Recovered,0.7,High,0.4,Moderate,0.2,Low
+P1663,Timothy Miller DDS,78,Male,29.2,117,78,166,Current,99.2,Diabetes,2021,Under Treatment,0.6,Moderate,0.8,High,0.4,Moderate
+P1871,Tammy Wade,58,Male,34.1,107,76,188.8,Never,98.8,Obesity,2019,Recovered,0.5,Moderate,0.7,High,0.8,High
+P1099,Audrey Scott,23,Male,24.7,152,89,81.9,Former,98.5,Cardiovascular Disease,2023,Critical,0.6,Moderate,0.2,Low,0.1,Low
+P1372,Brandon Larson,58,Female,27.7,109,62,175,Former,99,Diabetes,2019,Recovered,0.5,Moderate,0.7,High,0.5,Moderate
+P1087,Lynn Trujillo,23,Male,29.5,131,86,57.9,Never,99.7,Cardiovascular Disease,2019,Recovered,0.4,Moderate,0.1,Low,0,Low
+P1458,Linda May,50,Female,27.5,118,74,173,Never,98.4,Diabetes,2019,Recovered,0.3,Moderate,0.6,Moderate,0.4,Moderate
+P1330,Amanda Barajas,33,Male,19.9,137,98,96.3,Current,98.6,Cardiovascular Disease,2023,Under Treatment,0.6,Moderate,0.2,Low,0.1,Low
+P1214,Antonio Wilson,58,Female,18.2,146,90,158.1,Current,98.7,Cardiovascular Disease,2024,Recovered,0.8,High,0.5,Moderate,0.5,Moderate
+P1466,Robert Donaldson,21,Female,23.9,116,63,143,Current,100.3,Diabetes,2020,Recovered,0.3,Moderate,0.5,Moderate,0.3,Moderate
+P1121,John Glass,66,Male,18.4,148,100,67.8,Current,97.1,Cardiovascular Disease,2020,Recovered,0.8,High,0.4,Moderate,0.3,Moderate
+P1614,Frank Edwards,73,Male,28.5,115,64,173,Never,99.1,Diabetes,2024,Under Treatment,0.4,Moderate,0.7,High,0.3,Moderate
+P1020,Matthew Payne,37,Male,26.8,140,90,60.6,Former,98.5,Cardiovascular Disease,2019,Recovered,0.6,Moderate,0.2,Low,0.1,Low
+P1700,Nathan Ruiz,49,Male,34.3,115,64,128.8,Never,99,Obesity,2021,Recovered,0.3,Moderate,0.7,High,0.8,High
+P1071,Brandi Moore,64,Male,28.3,133,99,58.4,Current,98.1,Cardiovascular Disease,2018,Recovered,0.8,High,0.4,Moderate,0.3,Moderate
+P1106,Erik Le,18,Female,18.2,156,85,110.7,Never,98.6,Cardiovascular Disease,2023,Under Treatment,0.3,Moderate,0,Low,0.1,Low
+P1270,Charles Calhoun,81,Male,23.1,125,98,58.1,Current,99.1,Cardiovascular Disease,2018,Critical,0.6,Moderate,0.4,Moderate,0.3,Moderate
+P1860,Veronica Garcia,32,Female,38,116,79,102,Never,100.8,Obesity,2024,Recovered,0.1,Low,0.2,Low,0.6,Moderate
+P1435,Jessica Evans,27,Female,18.1,104,63,145,Former,99.2,Diabetes,2021,Recovered,0.3,Moderate,0.5,Moderate,0.3,Moderate
+P1102,Austin Jimenez,40,Female,28.9,126,98,119,Former,98,Cardiovascular Disease,2023,Recovered,0.3,Moderate,0.1,Low,0.4,Moderate

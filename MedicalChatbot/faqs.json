@@ -1,0 +1,78 @@
+[
+  {
+    "question": "What are the hospital hours?",
+    "answer": "Admin is available from 9 AM to 7 PM. Trauma and Emergency services are available 24/7."
+  },
+  {
+    "question": "How can I book a doctor appointment?",
+    "answer": "You can book appointments between 8 AM to 3 PM at the front desk or call  +91 998849884."
+  },
+  {
+    "question": "Is ambulance service available?",
+    "answer": "Yes, our ambulance is available 24/7. Call 1108 for emergencies."
+  },
+  {
+    "question": "Do you offer online consultations?",
+    "answer": "Yes, we provide teleconsultation. Contact admin at  +91 998849884 to schedule."
+  },
+  {
+    "question": "Which departments are available?",
+    "answer": "We offer Cardiology, Endocrinology, Diabetology, General Medicine, and Nutrition services."
+  },
+  {
+    "question": "Where is the hospital located?",
+    "answer": "We are located near City Center, next to the Health Mall. Visit the homepage for map and directions."
+  },
+  {
+    "question": "Do you accept health insurance?",
+    "answer": "Yes, we accept most major insurance providers. Please bring your insurance card during registration."
+  },
+  {
+    "question": "What should I do in case of a heart attack?",
+    "answer": "Call 1108 immediately. While waiting, keep the patient calm and seated. Avoid giving food or water."
+  },
+  {
+    "question": "How can I prevent diabetes?",
+    "answer": "Eat healthy, stay active, avoid sugary drinks, and monitor your blood sugar regularly if you're at risk."
+  },
+  {
+    "question": "What are the symptoms of high blood pressure?",
+    "answer": "Often none, but sometimes headaches, dizziness, or nosebleeds. Regular check-ups are important."
+  },
+  {
+    "question": "How much water should I drink daily?",
+    "answer": "Generally 2 to 3 liters per day for adults, more in hot weather or if you're active."
+  },
+  {
+    "question": "What is a normal blood sugar level?",
+    "answer": "Fasting: 70-99 mg/dL. Post-meal: less than 140 mg/dL. Values vary, always check with your doctor."
+  },
+  {
+    "question": "Do you have diet counseling?",
+    "answer": "Yes, our nutritionists provide diet counseling for diabetes, obesity, and general wellness."
+  },
+  {
+    "question": "How often should I do a health check-up?",
+    "answer": "Annually is recommended for adults. More frequent check-ups if you have chronic conditions."
+  },
+  {
+    "question": "Can I get vaccination at the hospital?",
+    "answer": "Yes, we provide flu, hepatitis, COVID-19, and other recommended vaccines. Ask the admin for details."
+  },
+  {
+    "question": "What should I do if I have a fever?",
+    "answer": "Rest, stay hydrated, and monitor your temperature. If it persists or is very high, consult a doctor."
+  },
+  {
+    "question": "How can I manage stress effectively?",
+    "answer": "Practice relaxation techniques like deep breathing, yoga, or meditation. Regular exercise also helps."
+  },
+  {
+    "question": "What are the visiting hours for patients?",
+    "answer": "Visiting hours are from 11 AM to 1 PM and 5 PM to 7 PM daily. Please check with the nurse for specific patient policies."
+  },
+{
+  "question": "I still have questions, who can I contact?",
+  "answer": "For any further questions, please contact our admin at +91 998849884 or visit the front desk during hospital hours."
+}  
+]
